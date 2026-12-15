@@ -1,0 +1,263 @@
+[
+ {
+  "slug": "keraton-yogyakarta",
+  "nama": "Keraton Yogyakarta",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Istana Kasultanan yang masih menjadi pusat budaya",
+  "ikon": "🏯",
+  "deskripsi": "Kompleks istana Kasultanan Yogyakarta yang hingga kini menjadi pusat adat dan budaya Jawa. Di sini digelar banyak pementasan, upacara, dan prosesi yang menjadi sumber tradisi di sekitarnya.",
+  "sejarah": "Keraton Yogyakarta berdiri sebagai pusat pemerintahan Kasultanan Yogyakarta dan terus menjalankan upacara adat. Banyak tradisi dalam situs ini, seperti Sekaten, Grebeg, dan Labuhan, bersumber dari lingkungan keraton.",
+  "lat": -7.8053,
+  "lng": 110.3642,
+  "tips": [
+   "Datang pagi untuk menikmati suasana yang lebih tenang",
+   "Berpakaian sopan dan ikuti arahan abdi dalem",
+   "Cek jadwal pementasan di kanal resmi keraton sebelum berkunjung"
+  ],
+  "kaitan": {
+   "kuliner": [
+    "Gudeg Yogyakarta"
+   ],
+   "tradisi": [
+    "Wayang Kulit Yogyakarta",
+    "Gamelan Yogyakarta",
+    "Tari Bedhaya dan Serimpi",
+    "Sekaten dan Grebeg",
+    "Tapa Bisu Mubeng Beteng 1 Suro"
+   ]
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "pasar-beringharjo",
+  "nama": "Pasar Beringharjo",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Pasar tradisional tempat batik dan jajanan bertemu",
+  "ikon": "🛍️",
+  "deskripsi": "Pasar tradisional di kawasan Malioboro yang terkenal dengan batik, kain, dan jajanan pasar. Cocok untuk mengenal denyut perdagangan tradisional Yogyakarta.",
+  "sejarah": "Pasar ini berada di sumbu utama kota dan menjadi tempat banyak warga berbelanja kebutuhan harian serta kerajinan.",
+  "lat": -7.7988,
+  "lng": 110.3659,
+  "tips": [
+   "Datang pagi saat pasar paling ramai",
+   "Tawar dengan sopan untuk kain dan kerajinan",
+   "Cicipi jajanan pasar di lorong makanan"
+  ],
+  "kaitan": {
+   "kuliner": [
+    "Bakpia Pathok",
+    "Geplak"
+   ],
+   "tradisi": [
+    "Batik Yogyakarta"
+   ]
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "kotagede",
+  "nama": "Kotagede",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Kota tua dengan lorong sempit dan jajanan legendaris",
+  "ikon": "🏘️",
+  "deskripsi": "Kawasan kota tua di tenggara Yogyakarta dengan lorong-lorong sempit, rumah tradisional, dan kerajinan perak. Banyak jajanan tradisional, seperti kipo dan yangko, lekat dengan kawasan ini.",
+  "sejarah": "Kotagede dikenal sebagai salah satu kawasan tertua di Yogyakarta, dengan banyak bangunan dan permukiman bersejarah.",
+  "lat": -7.8291,
+  "lng": 110.3989,
+  "tips": [
+   "Jelajahi dengan berjalan kaki atau bersepeda",
+   "Singgah di toko jajanan tradisional",
+   "Kunjungi bengkel kerajinan perak"
+  ],
+  "kaitan": {
+   "kuliner": [
+    "Kipo",
+    "Yangko",
+    "Kue Kembang Waru"
+   ],
+   "tradisi": [
+    "Batik Yogyakarta"
+   ]
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "candi-prambanan",
+  "nama": "Candi Prambanan",
+  "wilayah": "sleman",
+  "tagline": "Kompleks candi Hindu dan panggung Ramayana",
+  "ikon": "🛕",
+  "deskripsi": "Kompleks candi Hindu yang menjulang di perbatasan Sleman. Di panggung terbuka dekat kompleks ini, Sendratari Ramayana dipentaskan dengan latar candi.",
+  "sejarah": "Candi Prambanan termasuk Situs Warisan Dunia UNESCO. Kisah relief Ramayana pada candinya menjadi sumber inspirasi sendratari yang dipentaskan di kawasan ini.",
+  "lat": -7.752,
+  "lng": 110.4915,
+  "tips": [
+   "Datang menjelang sore agar lebih sejuk",
+   "Pesan tiket pementasan lebih dulu pada jadwal resmi",
+   "Pakai alas kaki yang nyaman"
+  ],
+  "kaitan": {
+   "kuliner": [],
+   "tradisi": [
+    "Sendratari Ramayana Prambanan"
+   ]
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "kaliurang",
+  "nama": "Kaliurang",
+  "wilayah": "sleman",
+  "tagline": "Hawa sejuk lereng Merapi dan jadah tempe",
+  "ikon": "⛰️",
+  "deskripsi": "Kawasan wisata di lereng Gunung Merapi dengan udara sejuk. Tempat ini juga dikenal sebagai tempat menikmati jadah tempe yang hangat.",
+  "sejarah": "Kaliurang berada di kaki Gunung Merapi dan sejak lama menjadi tujuan berlibur warga yang mencari udara sejuk.",
+  "lat": -7.6,
+  "lng": 110.428,
+  "tips": [
+   "Bawa jaket karena udara dingin",
+   "Cicipi jadah tempe selagi hangat",
+   "Pantau kondisi Merapi dari kanal resmi sebelum berangkat"
+  ],
+  "kaitan": {
+   "kuliner": [
+    "Jadah Tempe"
+   ],
+   "tradisi": []
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "pantai-parangtritis",
+  "nama": "Pantai Parangtritis",
+  "wilayah": "bantul",
+  "tagline": "Pantai selatan yang lekat dengan tradisi labuhan",
+  "ikon": "🌊",
+  "deskripsi": "Pantai di selatan Bantul yang menghadap Samudra Hindia. Kawasan ini lekat dengan tradisi labuhan dan cerita rakyat yang hidup di pesisir selatan.",
+  "sejarah": "Pesisir selatan dipandang sakral dalam tradisi Jawa. Labuhan keraton dilakukan di beberapa lokasi, termasuk pantai di sekitarnya.",
+  "lat": -8.0255,
+  "lng": 110.3318,
+  "tips": [
+   "Perhatikan rambu dan larangan berenang",
+   "Datang sore untuk menikmati matahari terbenam",
+   "Hormati lokasi yang disakralkan warga"
+  ],
+  "kaitan": {
+   "kuliner": [
+    "Mangut Lele"
+   ],
+   "tradisi": [
+    "Labuhan"
+   ]
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "imogiri",
+  "nama": "Imogiri",
+  "wilayah": "bantul",
+  "tagline": "Pemakaman raja dan kampung wedang uwuh",
+  "ikon": "🏞️",
+  "deskripsi": "Kawasan perbukitan di Bantul yang dikenal dengan kompleks pemakaman raja-raja Mataram. Imogiri juga disebut sebagai asal minuman rempah wedang uwuh.",
+  "sejarah": "Imogiri menjadi tempat peristirahatan terakhir para raja Mataram dan keluarga keraton. Dari kawasan ini lahir minuman rempah yang kini menjadi oleh-oleh khas.",
+  "lat": -7.927,
+  "lng": 110.391,
+  "tips": [
+   "Berpakaian sopan saat berkunjung ke makam",
+   "Cicipi wedang uwuh langsung di tempat asalnya",
+   "Tanyakan aturan berkunjung pada petugas setempat"
+  ],
+  "kaitan": {
+   "kuliner": [
+    "Wedang Uwuh",
+    "Sate Klathak"
+   ],
+   "tradisi": []
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "gunung-api-purba-nglanggeran",
+  "nama": "Gunung Api Purba Nglanggeran",
+  "wilayah": "gunungkidul",
+  "tagline": "Gunung api purba dan desa wisata yang dikelola warga",
+  "ikon": "🌋",
+  "deskripsi": "Kawasan perbukitan batuan gunung api purba di Gunungkidul. Desa wisata di sekitarnya dikelola masyarakat dan menawarkan pendakian ringan serta suasana desa.",
+  "sejarah": "Lanskap batuan ini terbentuk dari aktivitas gunung api di masa purba, dan kini menjadi desa wisata dengan kegiatan yang dikelola warga.",
+  "lat": -7.845,
+  "lng": 110.547,
+  "tips": [
+   "Berangkat pagi agar pendakian lebih nyaman",
+   "Bawa air minum cukup",
+   "Mampir ke kegiatan warga di desa wisata"
+  ],
+  "kaitan": {
+   "kuliner": [],
+   "tradisi": []
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "gua-pindul",
+  "nama": "Gua Pindul (Bejiharjo)",
+  "wilayah": "gunungkidul",
+  "tagline": "Susur gua dengan ban di kawasan karst",
+  "ikon": "🕳️",
+  "deskripsi": "Wisata susur gua di Desa Bejiharjo, Gunungkidul. Pengunjung menyusuri sungai dalam gua dengan ban, ditemani pemandu dari warga.",
+  "sejarah": "Kawasan karst Gunungkidul menyimpan banyak gua dan aliran sungai bawah tanah. Wisata ini dikembangkan oleh masyarakat desa setempat.",
+  "lat": -7.926,
+  "lng": 110.658,
+  "tips": [
+   "Gunakan pemandu resmi dan perlengkapan keselamatan",
+   "Hindari berkunjung saat hujan deras",
+   "Pakai pakaian yang cepat kering"
+  ],
+  "kaitan": {
+   "kuliner": [],
+   "tradisi": []
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "kalibiru",
+  "nama": "Kalibiru",
+  "wilayah": "kulon-progo",
+  "tagline": "Hutan kemasyarakatan di perbukitan Menoreh",
+  "ikon": "🌲",
+  "deskripsi": "Kawasan hutan kemasyarakatan di perbukitan Menoreh, Kulon Progo. Dari ketinggian terlihat pemandangan waduk dan perbukitan hijau.",
+  "sejarah": "Kawasan ini dikelola oleh kelompok masyarakat setempat sebagai wisata alam yang tetap menjaga hutan.",
+  "lat": -7.812,
+  "lng": 110.144,
+  "tips": [
+   "Datang pagi saat cuaca cerah",
+   "Ikuti aturan pengelola untuk kegiatan di pohon",
+   "Bawa jas hujan saat musim hujan"
+  ],
+  "kaitan": {
+   "kuliner": [],
+   "tradisi": []
+  },
+  "koordinat_perkiraan": true
+ },
+ {
+  "slug": "pantai-glagah",
+  "nama": "Pantai Glagah",
+  "wilayah": "kulon-progo",
+  "tagline": "Pantai berlaguna di pesisir barat daya",
+  "ikon": "🌅",
+  "deskripsi": "Pantai di pesisir selatan Kulon Progo dengan laguna dan tanggul pemecah ombak. Suasananya lapang dan cocok untuk berjalan santai sore hari.",
+  "sejarah": "Pesisir Kulon Progo memiliki garis pantai panjang. Kawasan Glagah dikenal dengan lagunanya yang tenang.",
+  "lat": -7.906,
+  "lng": 110.063,
+  "tips": [
+   "Perhatikan rambu keselamatan pantai",
+   "Datang sore untuk suasana sejuk",
+   "Jaga kebersihan pantai"
+  ],
+  "kaitan": {
+   "kuliner": [],
+   "tradisi": []
+  },
+  "koordinat_perkiraan": true
+ }
+]

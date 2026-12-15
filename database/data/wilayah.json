@@ -1,0 +1,77 @@
+[
+ {
+  "slug": "kota-yogyakarta",
+  "nama": "Kota Yogyakarta",
+  "tagline": "Jantung keraton dan denyut budaya Jawa",
+  "deskripsi": "Pusat pemerintahan dan kebudayaan DIY. Di sini berdiri Keraton Yogyakarta, pasar-pasar tradisional, dan deretan warung gudeg yang menjadi ikon kuliner. Banyak pementasan seni, dari wayang hingga tari keraton, berpusat di kawasan ini.",
+  "ciri_khas": [
+   "Keraton dan kawasan Malioboro",
+   "Sentra gudeg dan jajanan khas",
+   "Pusat seni pertunjukan dan kerajinan batik"
+  ],
+  "lat": -7.7956,
+  "lng": 110.3695,
+  "warna": "#d9b25f",
+  "urutan": 1
+ },
+ {
+  "slug": "sleman",
+  "nama": "Sleman",
+  "tagline": "Dari lereng Merapi sampai kompleks candi",
+  "deskripsi": "Kabupaten di sisi utara DIY yang membentang dari dataran subur hingga lereng Gunung Merapi. Candi Prambanan, panggung Sendratari Ramayana, dan kawasan sejuk Kaliurang ada di wilayah ini.",
+  "ciri_khas": [
+   "Kompleks candi dan panggung terbuka",
+   "Kawasan lereng Merapi yang sejuk",
+   "Kuliner khas dataran tinggi"
+  ],
+  "lat": -7.7158,
+  "lng": 110.3555,
+  "warna": "#4f8a5b",
+  "urutan": 2
+ },
+ {
+  "slug": "bantul",
+  "nama": "Bantul",
+  "tagline": "Pesisir selatan, sentra kerajinan, dan dapur kampung",
+  "deskripsi": "Kabupaten di selatan Yogyakarta yang berbatasan dengan Samudra Hindia. Wilayah ini dikenal dengan pesisir Parangtritis, Imogiri, kampung kerajinan, serta sajian seperti sate klathak dan mangut lele.",
+  "ciri_khas": [
+   "Pantai selatan dan tradisi labuhan",
+   "Imogiri dan pengrajin rempah",
+   "Warung kampung dengan rasa khas"
+  ],
+  "lat": -7.8882,
+  "lng": 110.329,
+  "warna": "#c0623a",
+  "urutan": 3
+ },
+ {
+  "slug": "gunungkidul",
+  "nama": "Gunungkidul",
+  "tagline": "Perbukitan karst, gua, dan gunung api purba",
+  "deskripsi": "Kabupaten berkarakter perbukitan karst di tenggara DIY. Lanskapnya menghadirkan gunung api purba, gua-gua, dan desa wisata dengan kehidupan yang bertumpu pada alam.",
+  "ciri_khas": [
+   "Perbukitan karst dan gua",
+   "Desa wisata berbasis masyarakat",
+   "Panorama gunung dan pantai"
+  ],
+  "lat": -7.964,
+  "lng": 110.6,
+  "warna": "#8a6b3f",
+  "urutan": 4
+ },
+ {
+  "slug": "kulon-progo",
+  "nama": "Kulon Progo",
+  "tagline": "Perbukitan Menoreh dan pantai barat",
+  "deskripsi": "Kabupaten di barat DIY dengan perbukitan Menoreh di utara dan garis pantai di selatan. Wilayah ini menawarkan pemandangan hijau, hutan kemasyarakatan, dan pesisir yang masih lapang.",
+  "ciri_khas": [
+   "Perbukitan Menoreh",
+   "Hutan kemasyarakatan dan waduk",
+   "Pantai berlaguna di selatan"
+  ],
+  "lat": -7.857,
+  "lng": 110.16,
+  "warna": "#3f7f8a",
+  "urutan": 5
+ }
+]
