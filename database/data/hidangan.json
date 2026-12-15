@@ -1,0 +1,1959 @@
+[
+ {
+  "nama": "Gudeg Yogyakarta",
+  "ejaan_lain": [
+   "Gudheg",
+   "Gudeg Jogja"
+  ],
+  "slug": "gudeg-yogyakarta",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Olahan nangka muda manis gurih bersantan kental warisan budaya kuliner Yogyakarta.",
+  "rasa": "manis",
+  "jenis": "Makanan berat",
+  "ikon": "🍛",
+  "asal_usul": "Dalam dokumentasi resmi Dinas Kebudayaan DIY dan buku Jejak Rasa dari Yogyakarta terbitan Kementerian Pendidikan dan Kebudayaan, gudeg dicatat sebagai masakan khas Yogyakarta berbahan utama nangka muda atau gori yang direbus berjam-jam bersama santan, gula merah, dan daun jati sebagai pewarna merah alami. Gudeg juga telah tercatat dalam daftar Warisan Budaya Takbenda Indonesia dan berkembang dalam beberapa jenis utama, yakni gudeg kering, gudeg basah, dan gudeg manggar yang memakai bunga kelapa muda. Kajian akademik bidang gastronomi menyebutkan bahwa nama gudeg berasal dari kata bahasa Jawa hangudek yang berarti mengaduk, merujuk pada proses pemasakan dalam jumlah besar menggunakan centong besar menyerupai dayung, dan memperkirakan hidangan ini sudah ada sejak sekitar tahun 1500-an. Sementara itu, menurut cerita lisan yang beredar di masyarakat, gudeg konon tidak lahir di lingkungan istana, melainkan diracik masyarakat pada masa awal pembukaan Alas Mentaok di Kotagede sebelum kemudian dikenal luas sebagai ikon kuliner Yogyakarta. Catatan tertulis primer abad ke-16 mengenai resep paling awal gudeg belum terverifikasi dalam sumber resmi yang diakses.",
+  "filosofi_atau_makna": "Proses memasaknya yang memakan waktu berjam-jam mencerminkan ketekunan dan kesabaran dalam tradisi dapur Jawa.",
+  "bahan": [
+   {
+    "nama": "Nangka muda (gori)",
+    "takaran_umum": "1 kg",
+    "tampilan": "Potongan agak kecil berwarna putih kekuningan dan berserat saat mentah, berubah menjadi cokelat kemerahan serta empuk setelah dimasak"
+   },
+   {
+    "nama": "Santan encer",
+    "takaran_umum": "1 liter",
+    "tampilan": "Cairan putih keruh bertekstur encer dari perasan kelapa"
+   },
+   {
+    "nama": "Air",
+    "takaran_umum": "500 ml",
+    "tampilan": "Cairan jernih untuk melunakkan nangka muda"
+   },
+   {
+    "nama": "Kuah santan areh",
+    "takaran_umum": "",
+    "tampilan": "Kuah sangat kental berwarna putih gading hingga kekuningan yang bercampur ampas minyak kelapa (blondo)"
+   },
+   {
+    "nama": "Ayam kampung",
+    "takaran_umum": "1/4 ekor",
+    "tampilan": "Potongan daging ayam berserat padat berwarna cokelat pucat setelah dibumbui"
+   },
+   {
+    "nama": "Telur rebus",
+    "takaran_umum": "5 butir",
+    "tampilan": "Telur bulat kupas berwarna cokelat pekat merata di bagian luar"
+   },
+   {
+    "nama": "Gula merah",
+    "takaran_umum": "135 gram",
+    "tampilan": "Bongkahan gula kelapa berwarna cokelat tua"
+   },
+   {
+    "nama": "Bawang merah",
+    "takaran_umum": "15 siung",
+    "tampilan": "Umbi lapis kecil berwarna ungu kemerahan"
+   },
+   {
+    "nama": "Bawang putih",
+    "takaran_umum": "6 siung",
+    "tampilan": "Siung berwarna putih kekuningan"
+   },
+   {
+    "nama": "Kemiri sangrai",
+    "takaran_umum": "8 butir",
+    "tampilan": "Biji bulat putih kekuningan dengan bercak sangrai"
+   },
+   {
+    "nama": "Ketumbar",
+    "takaran_umum": "3 sendok makan",
+    "tampilan": "Butiran kecil bulat berwarna cokelat muda"
+   },
+   {
+    "nama": "Lengkuas",
+    "takaran_umum": "2 cm (memarkan)",
+    "tampilan": "Rimpang keras berserat berwarna putih kemerahan"
+   },
+   {
+    "nama": "Serai",
+    "takaran_umum": "1 batang (memarkan)",
+    "tampilan": "Batang berlapis berwarna putih kehijauan"
+   },
+   {
+    "nama": "Daun salam",
+    "takaran_umum": "2 lembar",
+    "tampilan": "Helai daun lonjong berwarna hijau tua hingga kecokelatan"
+   },
+   {
+    "nama": "Daun jati",
+    "takaran_umum": "",
+    "tampilan": "Daun lebar bertekstur agak kasar untuk memberi warna merah kecokelatan alami"
+   },
+   {
+    "nama": "Garam",
+    "takaran_umum": "1 sendok teh dan 1/2 sendok makan untuk bumbu halus",
+    "tampilan": "Kristal putih halus"
+   }
+  ],
+  "alat_tradisional": [
+   "Panci atau kuali masak",
+   "Centong pengaduk besar menyerupai dayung",
+   "Pisau dan telenan",
+   "Baskom",
+   "Kompor atau tungku"
+  ],
+  "cara": [
+   {
+    "langkah": "Potong nangka muda menjadi ukuran agak kecil dan cuci bersih sebelum dimasak.",
+    "isyarat_visual": "Potongan daging buah nangka muda terlihat putih kekuningan dengan serat rapi dan bersih dari getah."
+   },
+   {
+    "langkah": "Haluskan bawang merah, bawang putih, kemiri sangrai, ketumbar, gula merah, dan garam dengan sedikit air.",
+    "isyarat_visual": "Terbentuk pasta bumbu yang lembut, agak basah, dan berwarna cokelat keemasan."
+   },
+   {
+    "langkah": "Alasi dasar wadah masak dengan daun jati, lalu masukkan nangka muda, ayam kampung, serai, lengkuas, daun salam, bumbu halus, air, dan santan encer.",
+    "isyarat_visual": "Bahan terendam dalam cairan cokelat muda keruh dan tercium aroma rempah daun salam serta serai."
+   },
+   {
+    "langkah": "Masak selama sekitar satu jam hingga nangka muda mulai melunak dan warna kemerahan dari daun jati keluar.",
+    "isyarat_visual": "Kuah mendidih perlahan dan berubah warna menjadi cokelat kemerahan."
+   },
+   {
+    "langkah": "Setelah tiga puluh menit berjalan, masukkan telur rebus dan tambahan santan, lalu lanjutkan pemasakan selama sekitar tiga jam.",
+    "isyarat_visual": "Permukaan telur perlahan menyerap warna cokelat tua, kuah menyusut, dan aroma manis gurih santan menguat."
+   },
+   {
+    "langkah": "Aduk perlahan sesekali menggunakan centong besar agar bagian bawah tidak gosong hingga gudeg matang merata, lalu sajikan bersama kuah areh.",
+    "isyarat_visual": "Serat nangka tampak lembut berwarna cokelat tua kemerahan, berdampingan dengan siraman areh kental putih kekuningan."
+   }
+  ],
+  "variasi": [
+   "Gudeg kering (daya tahan lebih lama hingga sekitar dua hari, rasa lebih manis, populer di kawasan Wijilan)",
+   "Gudeg basah (menggunakan kuah areh lebih encer)",
+   "Gudeg manggar (berbahan bunga kelapa muda)",
+   "Gudeg kalengan (kemasan modern tahan lama)"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Kawasan Sentra Gudeg Wijilan (termasuk Gudeg Yu Djum dan Gudeg Bu Hj. Lies)",
+    "area": "Jalan Wijilan, Panembahan, Kemantren Kraton, Kota Yogyakarta",
+    "catatan": "Sentra gudeg kering paling dikenal di Yogyakarta dengan deretan warung legendaris yang tercatat oleh Dinas Pariwisata DIY, Dinas Kebudayaan DIY, serta liputan media arus utama; status buka harus dicek ulang.",
+    "sumber_id": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "cara_menikmati": "Disajikan hangat bersama nasi putih, siraman kuah areh kental, sambal goreng krecek pedas, serta lauk pelengkap seperti telur pindang, daging ayam kampung, tahu, atau tempe.",
+  "fakta": "Gudeg tercatat dalam Warisan Budaya Takbenda Indonesia; varian gudeg kering dapat bertahan hingga sekitar dua hari sehingga cocok dijadikan oleh-oleh.",
+  "visual": {
+   "wadah": "Piring anyaman rotan atau bambu beralas daun pisang berbentuk bulat, atau besek anyaman bambu persegi untuk kemasan oleh-oleh",
+   "komposisi": "Dari atas: setengah bagian piring diisi gundukan nasi putih pulen di sisi kiri; seperempat bagian kanan atas berisi tumpukan serat gudeg cokelat kemerahan; sisi kanan bawah berisi sambal goreng krecek oranye kemerahan; bagian tengah atas diberi satu butir telur pindang utuh atau belah dua, sepotong daging ayam kampung, dan siraman areh kental di puncak gudeg. Dari samping: nasi dan gudeg membentuk gundukan seimbang setinggi sekitar 4-5 cm dengan lauk bersandar di tepinya.",
+   "palet": [
+    "cokelat gudeg kemerahan #6b3a1e",
+    "cokelat telur pindang #4a2511",
+    "kuning gading areh #f3e5c",
+    "oranye kemerahan krecek #c84b",
+    "hijau daun pisang #4b7333",
+    "putih nasi #f8f7f"
+   ],
+   "garnish": "Siraman kuah areh kental berwarna putih gading pada puncak gudeg",
+   "uap_atau_asap": "Uap tipis lembut naik dari nasi dan gudeg hangat",
+   "latar_tradisional": "Alas daun pisang di atas meja kayu jati tua bersama sendok logam polos"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Masakan Khas Kraton Yogyakarta",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/artikel/detail/291-masakan--khas-kraton-yogyakarta",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   },
+   {
+    "id": 3,
+    "judul": "Gudeg Wijilan",
+    "penerbit": "Dinas Pariwisata Daerah Istimewa Yogyakarta (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/8045/gudeg-wijilan/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 4,
+    "judul": "Sentra Makanan / Minuman Tradisional (Gudeg Bu Hj. Lies)",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://jogjabudaya.jogjaprov.go.id/pencarian/data/31/2019?page=10&sort=nama",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 5,
+    "judul": "Gudeg Yu Djum dan 4 Tempat Sarapan Favorit di Jogja yang Sering Diburu Wisatawan",
+    "penerbit": "Kompas.com",
+    "url": "https://superapps.kompas.com/read/2008944/gudeg-yu-djum-dan-4-tempat-sarapan-favorit-di-jogja-yang-sering-diburu-wisatawan",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 6,
+    "judul": "Analisis Makanan Tradisional Yogyakarta sebagai Daya Tarik Wisata Kuliner",
+    "penerbit": "Universitas Dian Nuswantoro",
+    "url": "https://publikasi.dinus.ac.id/unclle/article/view/4674/2444",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Mangut Lele",
+  "ejaan_lain": [
+   "Manggut Lele"
+  ],
+  "slug": "mangut-lele",
+  "wilayah": "bantul",
+  "tagline": "Ikan lele goreng atau asap berkuah santan rempah gurih khas dapur tradisional Bantul.",
+  "rasa": "gurih",
+  "jenis": "Makanan berat",
+  "ikon": "🐟",
+  "asal_usul": "Dokumentasi resmi Dinas Kebudayaan DIY mencatat mangut lele sebagai hidangan tradisional Jawa berbahan utama ikan lele yang dimasak dengan bumbu tumis dan kuah santan kental, atau pada variasi lain memakai ikan tawes maupun sepat. Dalam perkembangan kuliner Bantul dan Yogyakarta, hidangan ini sangat identik dengan dapur legendaris Mbah Marto Ijoyo di Dusun Nggeneng, Panggungharjo, Sewon, Bantul. Menurut liputan Kompas dan Kumparan berdasarkan penuturan keluarga, Mbah Marto mulai merintis usaha mangut lele pada tahun 1969 (sementara media lain menyebut dekade 1960-an). Pada masa awal, ia berjalan kaki belasan kilometer sambil menggendong bakul dan kuali tanah liat melewati kampung-kampung hingga ke Pasar Beringharjo dan kawasan Gading. Sekitar tahun 1986, ia mulai berjualan di dekat kampus ISI Yogyakarta sebelum menetap di dapur rumahnya sendiri di Bantul dengan ciri khas pengasapan lele memakai bara kulit kelapa kering dan penyajian bersama gudeg serta garang asem. Catatan tertulis paling awal sebelum dekade 1960-an mengenai sejarah kemunculan mangut lele belum ditemukan dalam rujukan primer yang tersedia.",
+  "filosofi_atau_makna": "Penyajian langsung dari dapur kayu bakar (pawon) pada tradisi warung di Bantul mencerminkan nilai kekeluargaan dan keterbukaan tuan rumah terhadap tamu.",
+  "bahan": [
+   {
+    "nama": "Ikan lele",
+    "takaran_umum": "",
+    "tampilan": "Ikan utuh yang telah dibersihkan kulit lendir dan isi perutnya, berwarna kecokelatan setelah digoreng atau diasapi"
+   },
+   {
+    "nama": "Santan kental",
+    "takaran_umum": "",
+    "tampilan": "Cairan putih pekat dari perasan kelapa"
+   },
+   {
+    "nama": "Bawang merah",
+    "takaran_umum": "",
+    "tampilan": "Umbi lapis kecil berwarna ungu kemerahan"
+   },
+   {
+    "nama": "Bawang putih",
+    "takaran_umum": "",
+    "tampilan": "Siung putih kekuningan beraroma tajam"
+   },
+   {
+    "nama": "Jahe",
+    "takaran_umum": "",
+    "tampilan": "Rimpang berwarna kuning pucat bertekstur berserat"
+   },
+   {
+    "nama": "Lengkuas (laos)",
+    "takaran_umum": "",
+    "tampilan": "Rimpang keras berwarna putih kemerahan"
+   },
+   {
+    "nama": "Daun salam",
+    "takaran_umum": "",
+    "tampilan": "Helai daun lonjong berwarna hijau tua"
+   },
+   {
+    "nama": "Daun jeruk purut",
+    "takaran_umum": "",
+    "tampilan": "Daun hijau tua berlekuk ganda dengan aroma sitrus tajam"
+   },
+   {
+    "nama": "Gula merah",
+    "takaran_umum": "",
+    "tampilan": "Gula kelapa berwarna cokelat tua"
+   },
+   {
+    "nama": "Asam jawa",
+    "takaran_umum": "",
+    "tampilan": "Daging buah lengket berwarna cokelat tua"
+   },
+   {
+    "nama": "Garam",
+    "takaran_umum": "",
+    "tampilan": "Kristal putih halus"
+   }
+  ],
+  "alat_tradisional": [
+   "Kuali tanah liat dan wajan besar",
+   "Tungku kayu bakar (pawon)",
+   "Alat pengasap dengan bara kulit kelapa kering dan tusuk tulang daun kelapa (pada variasi lele asap Bantul)"
+  ],
+  "cara": [
+   {
+    "langkah": "Bersihkan kulit dan keluarkan kotoran di dalam perut ikan lele, lalu cuci hingga benar-benar bersih.",
+    "isyarat_visual": "Tubuh ikan tampak kesat, bersih dari lendir, dengan bagian perut terbuka rapi tanpa isi."
+   },
+   {
+    "langkah": "Lumuri ikan lele dengan bumbu dasar lalu goreng hingga matang, atau tusuk memakai tulang daun kelapa dan asapi di atas bara kulit kelapa kering pada gaya Bantul.",
+    "isyarat_visual": "Kulit ikan mengering keemasan atau kecokelatan berasap dengan aroma gurih panggangan."
+   },
+   {
+    "langkah": "Tumis bumbu meliputi bawang merah, bawang putih, daun salam, lengkuas, daun jeruk purut, dan jahe hingga harum.",
+    "isyarat_visual": "Bumbu berubah agak layu dan kecokelatan serta mengeluarkan aroma rempah yang tajam."
+   },
+   {
+    "langkah": "Tuangkan santan kental ke dalam tumisan bersama garam, gula merah, dan asam jawa.",
+    "isyarat_visual": "Kuah berubah menjadi putih kekuningan kecokelatan akibat larutnya gula merah dan santan."
+   },
+   {
+    "langkah": "Masukkan ikan lele goreng atau asap ke dalam kuah berbumbu dan biarkan mendidih perlahan hingga bumbu meresap.",
+    "isyarat_visual": "Kuah tampak sedikit mengental, berminyak tipis di permukaan, dan menyelimuti tubuh ikan."
+   },
+   {
+    "langkah": "Angkat ikan lele setelah matang meresap dan pisahkan rempah daun seperti daun salam, jahe, serta daun jeruk purut sebelum disajikan di atas piring.",
+    "isyarat_visual": "Ikan lele utuh tampak mengilap dalam genangan kuah santan kental yang harum."
+   }
+  ],
+  "variasi": [
+   "Mangut lele goreng (ikan digoreng sebelum dimasak kuah santan)",
+   "Mangut lele asap (ikan diasapi menggunakan kulit kelapa kering dan tusuk tulang daun kelapa)",
+   "Mangut berbahan ikan tawes atau ikan sepat"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Mangut Lele Mbah Marto Ijoyo",
+    "area": "Dusun Nggeneng, Desa Panggungharjo, Kapanewon Sewon, Kabupaten Bantul",
+    "catatan": "Usaha kuliner legendaris sejak dekade 1960-an (1969) yang dikenal karena teknik pengasapan lele memakai kulit kelapa kering dan penyajian langsung dari dapur kayu bakar; status buka harus dicek ulang.",
+    "sumber_id": [
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "cara_menikmati": "Disantap hangat dengan sendok bersama nasi putih dan lauk pendamping seperti gudeg, garang asem, atau sambal goreng krecek.",
+  "fakta": "Di Bantul, mangut lele Mbah Marto diasapi memakai bara kulit kelapa kering dan tusuk lidi daun kelapa, berbeda dari versi umum yang digoreng lebih dulu.",
+  "visual": {
+   "wadah": "Piring keramik atau piring seng tradisional agak cekung untuk menahan kuah santan",
+   "komposisi": "Dari atas: dua ekor ikan lele utuh ukuran sedang terbaring diagonal sedikit melengkung di tengah piring, separuh tenggelam dalam kuah santan kekuningan kecokelatan dengan semburat minyak rempah; di sisi pinggir piring diletakkan nasi putih atau disajikan terpisah. Dari samping: tubuh ikan dengan kumis dan sirip samar menonjol di atas permukaan kuah santan yang mengilap.",
+   "palet": [
+    "cokelat asap kulit lele #543826",
+    "kuning kecokelatan kuah santan #d99b",
+    "merah minyak rempah tipis #b84220",
+    "putih nasi #f8f7f",
+    "hijau daun pisang alas #4b7333"
+   ],
+   "garnish": "Semburat minyak rempah hangat di permukaan kuah santan",
+   "uap_atau_asap": "Uap hangat tipis disertai kesan aroma asap dapur kayu",
+   "latar_tradisional": "Kursi atau amben kayu Jawa di dapur berdinding bata dan tungku tradisional"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kuliner Tradisional: Mangut Lele",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://jogjabudaya.jogjaprov.go.id/pencarian/hasil/32/2086",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Mangut Lele Mbah Marto",
+    "penerbit": "Pemerintah Daerah Daerah Istimewa Yogyakarta",
+    "url": "https://jogjaprov.go.id/berita/mangut-lele-mbah-marto",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 3,
+    "judul": "Sejak 1969, Mangut Lele Mbah Marto Berawal dari Gendongan ke Beringharjo",
+    "penerbit": "Kompas.com Yogyakarta",
+    "url": "https://yogyakarta.kompas.com/read/2024/11/06/142623378/sejak-1969-mangut-lele-mbah-marto-berawal-dari-gendongan-ke-beringharjo",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 4,
+    "judul": "Kisah Usaha Mangut Lele Mbah Marto, Kuliner Legendaris di Yogyakarta",
+    "penerbit": "KumparanFOOD",
+    "url": "https://kumparan.com/kumparanfood/kisah-usaha-mangut-lele-mbah-marto-kuliner-legendaris-di-yogyakarta-23rUh47TwA2",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Brongkos Yogyakarta",
+  "ejaan_lain": [
+   "Berongkos",
+   "Sayur Brongkos"
+  ],
+  "slug": "brongkos-yogyakarta",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Sayur berkuah santan cokelat gelap beraroma keluwak dengan kacang tolo dan daging sapi.",
+  "rasa": "gurih",
+  "jenis": "Makanan berat",
+  "ikon": "🍲",
+  "asal_usul": "Dinas Kebudayaan DIY mengelompokkan brongkos sebagai lauk-pauk Jawa berkuah santan berwarna cokelat kehitaman karena penggunaan keluwak (Pangium edule) sebagai bumbu utamanya, dan hidangan ini banyak dijajakan di pasar tradisional maupun kawasan permukiman Yogyakarta. Brongkos juga telah tercatat dalam daftar Warisan Budaya Takbenda Daerah Istimewa Yogyakarta. Menurut kajian akademik dan dokumentasi rumah makan tradisional, warung brongkos di Yogyakarta mulai banyak dikenal sejak dekade 1950-an; salah satu pelestari yang bertahan hingga kini adalah Brongkos Handayani di selatan Alun-Alun Kidul yang berdiri sejak 1975 setelah sebelumnya berjualan es tape pada dekade 1960-an. Mengenai asal-usul penamaannya, kajian akademik Universitas Dian Nuswantoro mencatat penjelasan yang beredar bahwa nama brongkos berasal dari pelafalan masyarakat Jawa terhadap perpaduan kata bahasa Inggris dan Prancis brownhorst yang berarti masakan daging berwarna cokelat. Sementara itu, beredar pula cerita lisan yang menyebut brongkos sebagai sajian kegemaran kalangan Keraton Yogyakarta, namun naskah primer resmi dari keraton mengenai riwayat penciptaannya belum terverifikasi dalam sumber yang diakses.",
+  "filosofi_atau_makna": "Perpaduan rasa gurih santan, pekat keluwak, dan manis gula jawa mencerminkan keseimbangan cita rasa dalam tradisi kuliner masyarakat Jawa.",
+  "bahan": [
+   {
+    "nama": "Daging sapi atau koyor (tetelan sapi)",
+    "takaran_umum": "",
+    "tampilan": "Potongan dadu daging merah kecokelatan atau tetelan berserat lembut setelah direbus lama"
+   },
+   {
+    "nama": "Kacang tolo",
+    "takaran_umum": "",
+    "tampilan": "Biji kacang kecil lonjong berwarna krem dengan titik hitam di bagian tengah"
+   },
+   {
+    "nama": "Keluwak (kluwek)",
+    "takaran_umum": "",
+    "tampilan": "Isi biji berwarna hitam kecokelatan bertekstur lunak berminyak sebagai pewarna gelap kuah"
+   },
+   {
+    "nama": "Santan kelapa (encer dan kental) serta air kelapa",
+    "takaran_umum": "",
+    "tampilan": "Cairan putih susu yang berubah menjadi kuah cokelat kehitaman kental setelah bercampur keluwak"
+   },
+   {
+    "nama": "Tahu putih",
+    "takaran_umum": "",
+    "tampilan": "Potongan kotak tahu berwarna putih yang menyerap warna kuah menjadi cokelat muda di bagian luar"
+   },
+   {
+    "nama": "Bumbu halus dan rempah (bawang merah, bawang putih, ketumbar, kencur, kunyit, kemiri, gula jawa, air asam jawa, daun salam, serai, lengkuas, daun jeruk)",
+    "takaran_umum": "",
+    "tampilan": "Campuran pasta bumbu cokelat kekuningan bersama dedaunan aromatik"
+   }
+  ],
+  "alat_tradisional": [
+   "Panci atau kuali masak",
+   "Spatula atau sendok pengaduk",
+   "Baskom",
+   "Pisau dan telenan",
+   "Kompor atau tungku"
+  ],
+  "cara": [
+   {
+    "langkah": "Rebus daging sapi atau koyor hingga empuk, sementara kacang tolo direndam atau direbus hingga lunak.",
+    "isyarat_visual": "Daging tampak menyusut lembut dan biji kacang tolo mengembang empuk tanpa pecah."
+   },
+   {
+    "langkah": "Haluskan bawang merah, bawang putih, ketumbar, kencur, kunyit, kemiri, dan isi keluwak hingga merata.",
+    "isyarat_visual": "Terbentuk bumbu halus berwarna cokelat gelap kehitaman beraroma khas keluwak."
+   },
+   {
+    "langkah": "Tumis bumbu halus bersama lengkuas, serai, daun salam, dan daun jeruk hingga harum matang.",
+    "isyarat_visual": "Tumisan tampak mengilap gelap dan mengeluarkan bau rempah yang kuat."
+   },
+   {
+    "langkah": "Masukkan potongan daging ke dalam tumisan, tuangkan santan encer serta air kelapa, lalu masak bersama kacang tolo dan tahu putih hingga matang.",
+    "isyarat_visual": "Kuah mulai mendidih berwarna cokelat gelap dan tahu perlahan menyerap warna kuah."
+   },
+   {
+    "langkah": "Tuangkan santan kental dan gula jawa sambil terus diaduk hingga mendidih agar santan tidak pecah.",
+    "isyarat_visual": "Kuah tampak semakin pekat dan mengilap menyelimuti potongan daging, tahu, dan kacang tolo."
+   },
+   {
+    "langkah": "Tambahkan sedikit air asam jawa menjelang matang, lalu keluarkan lengkuas, serai, dan daun jeruk sebelum disajikan dalam mangkuk atau piring.",
+    "isyarat_visual": "Sajian tampak bersih dari rempah batang besar dengan kuah cokelat kehitaman pekat dan isian padat."
+   }
+  ],
+  "variasi": [
+   "Brongkos daging sapi",
+   "Brongkos koyor atau tetelan sapi",
+   "Brongkos campur tahu dan kacang tolo"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Warung Brongkos Handayani",
+    "area": "Jalan Gading No. 2, Patehan, Kemantren Kraton (selatan Alun-Alun Kidul), Kota Yogyakarta",
+    "catatan": "Warung legendaris yang berdiri sejak 1975 dan dikenal dengan menu brongkos koyor serta nasi brongkos campurnya; status buka harus dicek ulang.",
+    "sumber_id": [
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "cara_menikmati": "Disajikan panas dalam mangkuk atau piring bersama nasi putih dan disantap dengan sendok.",
+  "fakta": "Meski sama-sama memakai keluwak sehingga kuahnya gelap seperti rawon, brongkos khas Yogyakarta menggunakan santan kental, gula jawa, dan kacang tolo.",
+  "visual": {
+   "wadah": "Mangkuk keramik putih polos bermotif garis biru atau merah tradisional dengan sendok logam",
+   "komposisi": "Dari atas: mangkuk penuh terisi kuah cokelat kehitaman pekat dengan gumpalan daging sapi dan koyor, potongan dadu tahu putih kecokelatan, serta taburan kacang tolo krem berbintik hitam. Dari samping: permukaan kuah cokelat pekat sedikit berminyak sejajar bibir dalam mangkuk dengan potongan daging dan tahu menyembul.",
+   "palet": [
+    "hitam kecokelatan keluwak #2d1e",
+    "cokelat kuah santan #4c3224",
+    "krem tahu berserap bumbu #c9ad",
+    "krem kacang tolo #dfd1b"
+   ],
+   "garnish": "Butiran kacang tolo yang menyembul di permukaan kuah pekat",
+   "uap_atau_asap": "Kepulan uap hangat tipis di atas permukaan kuah",
+   "latar_tradisional": "Meja kayu sederhana di warung dekat alun-alun dengan piring nasi putih terpisah"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kuliner Tradisional: Brongkos",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://jogjabudaya.jogjaprov.go.id/pencarian/hasil/32/1956",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Karya Photo Story Brongkos Handayani (Bab I)",
+    "penerbit": "Universitas AMIKOM Yogyakarta",
+    "url": "https://eprints.amikom.ac.id/id/eprint/32869/2/BAB%20I.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   },
+   {
+    "id": 3,
+    "judul": "Analisis Makanan Tradisional Yogyakarta sebagai Daya Tarik Wisata Kuliner",
+    "penerbit": "Universitas Dian Nuswantoro",
+    "url": "https://publikasi.dinus.ac.id/unclle/article/view/4674/2444",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   },
+   {
+    "id": 4,
+    "judul": "8 Tempat Sarapan Enak di Jogja, Wajib Coba Nasi Rames di Warung Pojok Mbak Yuni (memuat Warung Brongkos Handayani)",
+    "penerbit": "Kompas.com",
+    "url": "https://superapps.kompas.com/read/3152019/8-tempat-sarapan-enak-di-jogja-wajib-coba-nasi-rames-di-warung-pojok-mbak-yuni",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 5,
+    "judul": "9 Tempat Makan di Sekitar Taman Sari Yogyakarta, Ada Brongkos Handayani",
+    "penerbit": "Kompas.com",
+    "url": "https://www.kompas.com/food/read/2021/10/08/220400975/9-tempat-makan-di-sekitar-taman-sari-yogyakarta-ada-brongkos-handayani",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Kue Kembang Waru",
+  "ejaan_lain": [
+   "Roti Kembang Waru"
+  ],
+  "slug": "kue-kembang-waru",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Kue panggang delapan kelopak khas Kotagede simbol delapan ajaran kepemimpinan.",
+  "rasa": "manis",
+  "jenis": "Kue",
+  "ikon": "🌼",
+  "asal_usul": "Dokumentasi resmi Dinas Kebudayaan Daerah Istimewa Yogyakarta mencatat Kue Kembang Waru sebagai salah satu kuliner tradisional khas Kotagede yang diwariskan turun-temurun oleh para perajinnya, bersanding dengan jajanan khas Kotagede lain seperti kipo dan legomoro. Kue bertekstur menyerupai bolu dengan bentuk bulat berkelopak delapan ini telah ditetapkan sebagai Warisan Budaya Takbenda Indonesia pada tahun 2019. Pada masa lalu, kue kembang waru dikenal sebagai salah satu kue kegemaran para raja era Kerajaan Mataram Islam. Penamaannya berasal dari bunga pohon waru yang dahulu banyak tumbuh di kawasan Kotagede. Menariknya, Dinas Kebudayaan DIY mencatat bahwa pemakaian bahan tepung terigu dalam adonan kue ini menunjukkan terjadinya akulturasi budaya Eropa dalam khazanah kuliner Kotagede. Sementara itu, menurut cerita yang dikutip dalam publikasi resmi pemerintah daerah, dahulu para sahabat kerajaan membuat kue ini karena melihat banyaknya pohon waru yang tumbuh di sekitar Kotagede. Tahun pasti penciptaan resep pertama kali serta nama perajin awalnya belum terdokumentasi secara tertulis dalam sumber resmi yang tersedia.",
+  "filosofi_atau_makna": "Delapan kelopak pada Kue Kembang Waru melambangkan Hastha Brata, yaitu delapan jalan utama kepemimpinan dalam falsafah Jawa (matahari, bulan, bintang, awan, air, tanah, samudra, dan angin) yang diharapkan mampu dijiwai dan diamalkan oleh pemimpin maupun penikmatnya.",
+  "bahan": [
+   {
+    "nama": "Tepung terigu",
+    "takaran_umum": "",
+    "tampilan": "Serbuk halus berwarna putih gading sebagai bahan dasar adonan bertekstur seperti bolu"
+   },
+   {
+    "nama": "Bahan pelengkap kue seperti gula, telur, dan lemak",
+    "takaran_umum": "",
+    "tampilan": "Adonan kental kekuningan yang matang berwarna cokelat keemasan dengan tekstur lembut menyerupai bolu"
+   }
+  ],
+  "alat_tradisional": [
+   "Cetakan kue bulat berkelopak delapan",
+   "Alat pemanggang atau oven"
+  ],
+  "cara": [
+   {
+    "langkah": ".",
+    "isyarat_visual": "Adonan kue bertekstur lembut menyerupai adonan bolu berwarna krem kekuningan."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Cetakan berbentuk bunga delapan sisi tampak bersih dan siap diisi adonan."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Adonan mengisi lekukan delapan sisi cetakan secara merata."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Adonan mengembang membentuk mahkota bunga dengan delapan kelopak jelas."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Bagian permukaan luar tampak kuning kecokelatan lembut dan bagian dalam empuk berserat bolu."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Kue tersusun rapi menjaga bentuk delapan kelopaknya tetap utuh."
+   }
+  ],
+  "variasi": [
+   "Kembang waru klasik rasa original"
+  ],
+  "tempat_mencicipi": [],
+  "cara_menikmati": "Dinikmati langsung sebagai kudapan pendamping teh atau kopi hangat maupun dijadikan buah tangan khas Kotagede.",
+  "fakta": "Kue Kembang Waru ditetapkan sebagai Warisan Budaya Takbenda Indonesia pada 2019 dan menyimpan jejak akulturasi Eropa melalui pemakaian tepung terigu.",
+  "visual": {
+   "wadah": "Piring keramik tradisional atau tampah anyaman bambu beralas daun pisang",
+   "komposisi": "Dari atas: tiga hingga lima buah kue berbentuk bunga bulat dengan tepat delapan lekukan kelopak yang simetris mengelilingi bagian tengah agak cembung, tersusun melingkar di atas alas daun pisang. Dari samping: setiap kue tampak setebal sekitar 2-3 cm dengan tepian bergelombang menyerupai kelopak bunga waru.",
+   "palet": [
+    "kuning keemasan kulit kue #d49a",
+    "cokelat panggang tepi kelopak #9c6221",
+    "kuning pucat bagian dalam #f2d28b",
+    "hijau daun pisang #4b7333"
+   ],
+   "garnish": "Tidak ada garnish tambahan; bentuk delapan kelopak dan tekstur panggang alami menjadi ciri utama",
+   "uap_atau_asap": "Tidak ada asap atau uap berlebih (disajikan pada suhu ruang)",
+   "latar_tradisional": "Meja kayu di ruang tamu klasik Kotagede dengan cangkir teh hangat di belakang"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kuliner Penuh Makna Khas Kotagede",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1771-kuliner-penuh-makna-khas-kotagede",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "5 Jajanan Khas Kotagede yang Paling Sering Dicari Wisatawan",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1386-5-jajanan-khas-kotagede-yang-paling-sering-dicari-wisatawan",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 3,
+    "judul": "Kembang Waru, Roti Khas dari Kotagede Penuh Filosofi",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1212-kembang-waru-roti-khas-dari-kotagede-penuh-filosofi",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 4,
+    "judul": "Nikmatnya Kue Kembang Waru Makanan Khas Kotagede Peninggalan Kerajaan Mataram Islam",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1394-nikmatnya-kue-kembang-waru-makanan-khas-kotagede-peninggalan-kerajaan-mataram-islam",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   }
+  ],
+  "keyakinan": "sedang"
+ },
+ {
+  "nama": "Yangko",
+  "ejaan_lain": [
+   "Kue Yangko"
+  ],
+  "slug": "yangko",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Kudapan manis kenyal berbahan tepung ketan dan kacang tanah khas Kotagede sejak 1921.",
+  "rasa": "manis",
+  "jenis": "Camilan",
+  "ikon": "🍡",
+  "asal_usul": "Yangko merupakan salah satu jajanan tradisional khas kawasan Kotagede, Yogyakarta, yang dicatat dalam publikasi resmi Dinas Kebudayaan DIY bersama kipo, kembang waru, legomoro, dan jadah manten sebagai buah tangan yang banyak dicari wisatawan. Dalam daftar kuliner khas buku Jejak Rasa dari Yogyakarta (2018), yangko juga tercantum sebagai bagian dari khazanah kuliner Yogyakarta. Berdasarkan kajian akademik Universitas Dian Nuswantoro mengenai gastronomi kuliner tradisional Yogyakarta, kudapan ini diperkirakan sudah ada sejak zaman kolonial Belanda pada tahun 1921. Kajian tersebut menjelaskan bahwa nama yangko berasal dari kata kiyangko; karena masyarakat Jawa pada masa itu mengalami kesulitan dalam mengucapkannya, sebutannya lambat laun disingkat dan berubah menjadi yangko. Secara bahan, yangko diracik dari tepung ketan, santan kelapa, tepung maizena, gula pasir, margarin, serta isian kacang tanah dan pasta perasa seperti pandan, stroberi, serta lemon. Catatan primer tertulis mengenai siapa perajin pertamanya dan latar bahasa asal kata kiyangko belum ditemukan dalam rujukan yang diakses.",
+  "filosofi_atau_makna": ".",
+  "bahan": [
+   {
+    "nama": "Tepung ketan",
+    "takaran_umum": "",
+    "tampilan": "Serbuk halus putih bersih yang menghasilkan adonan kenyal lembut saat dimasak"
+   },
+   {
+    "nama": "Santan kelapa",
+    "takaran_umum": "",
+    "tampilan": "Cairan putih keruh pemberi rasa gurih pada adonan ketan"
+   },
+   {
+    "nama": "Tepung maizena",
+    "takaran_umum": "",
+    "tampilan": "Serbuk putih sangat halus untuk membantu tekstur dan taburan luar agar tidak lengket"
+   },
+   {
+    "nama": "Kacang tanah",
+    "takaran_umum": "",
+    "tampilan": "Biji kacang berwarna cokelat muda kekuningan yang dicincang atau dihaluskan sebagai isian"
+   },
+   {
+    "nama": "Gula pasir",
+    "takaran_umum": "",
+    "tampilan": "Kristal putih manis"
+   },
+   {
+    "nama": "Margarin",
+    "takaran_umum": "",
+    "tampilan": "Lemak padat berwarna kuning lembut"
+   },
+   {
+    "nama": "Pasta perasa dan pewarna (pandan, lemon, stroberi)",
+    "takaran_umum": "",
+    "tampilan": "Cairan pewarna hijau, kuning, atau merah muda yang memberi ragam warna cerah pada adonan"
+   }
+  ],
+  "alat_tradisional": [
+   "Wajan",
+   "Baskom",
+   "Alat pengukus atau cetakan kue"
+  ],
+  "cara": [
+   {
+    "langkah": ".",
+    "isyarat_visual": "Adonan cair kental berwarna pastel (hijau, kuning, atau merah muda) tercampur halus tanpa gumpalan."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Adonan mengental menjadi massa yang padat, kenyal, dan mengilap."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Remahan kacang tanah tampak berwarna cokelat keemasan dan beraroma gurih."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Isian kacang tertutup rapi di bagian tengah adonan ketan yang lentur."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Potongan kubus persegi panjang tampak berselimut serbuk tipis putih agar tidak saling menempel."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Potongan yangko aneka warna tersusun rapi dalam baris kotak kemasan."
+   }
+  ],
+  "variasi": [
+   "Yangko rasa kacang klasik dengan varian warna pandan, stroberi, dan lemon"
+  ],
+  "tempat_mencicipi": [],
+  "cara_menikmati": "Disantap langsung dalam potongan kecil sebagai camilan manis atau oleh-oleh pendamping teh hangat.",
+  "fakta": "Yangko berasal dari Kotagede dan diperkirakan muncul sejak 1921 pada masa kolonial Belanda, berawal dari kata kiyangko yang disederhanakan lidah Jawa.",
+  "visual": {
+   "wadah": "Piring kecil keramik atau kotak kardus oleh-oleh bersekat kertas tipis",
+   "komposisi": "Dari atas: delapan hingga sembilan potong kue berbentuk kotak kubus atau persegi panjang dalam warna pastel hijau pandan, kuning lemon, putih, dan merah muda stroberi, tersusun rapi dalam pola grid tiga kali tiga; satu potong terlihat terbelah memperlihatkan isian remahan kacang cokelat di tengah. Dari samping: potongan setebal sekitar 2 cm berpermukaan berbedak tepung putih halus.",
+   "palet": [
+    "hijau pastel pandan #9fd49c",
+    "merah muda stroberi #f0a8b",
+    "kuning lembut lemon #f5de",
+    "putih bedak maizena #f7f6f",
+    "cokelat kacang sangrai #8c5a"
+   ],
+   "garnish": "Taburan tipis tepung maizena putih pada permukaan kue",
+   "uap_atau_asap": "Tidak ada asap atau uap (disajikan dingin atau suhu ruang)",
+   "latar_tradisional": "Taplak kain lurik atau meja kayu di rumah produksi tradisional Kotagede"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "5 Jajanan Khas Kotagede yang Paling Sering Dicari Wisatawan",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1386-5-jajanan-khas-kotagede-yang-paling-sering-dicari-wisatawan",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Analisis Makanan Tradisional Yogyakarta sebagai Daya Tarik Wisata Kuliner",
+    "penerbit": "Universitas Dian Nuswantoro",
+    "url": "https://publikasi.dinus.ac.id/unclle/article/view/4674/2444",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   },
+   {
+    "id": 3,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   }
+  ],
+  "keyakinan": "sedang"
+ },
+ {
+  "nama": "Sate Klathak",
+  "ejaan_lain": [
+   "Sate Klatak"
+  ],
+  "slug": "sate-klathak",
+  "wilayah": "bantul",
+  "tagline": "Sate kambing muda berjeruji besi sepeda dengan bumbu garam gurih khas Jejeran, Bantul.",
+  "rasa": "gurih",
+  "jenis": "Makanan berat",
+  "ikon": "🍢",
+  "asal_usul": "Dokumentasi resmi Dinas Kebudayaan Kabupaten Bantul mencatat sate klathak berasal dari kawasan Pasar Jejeran, Wonokromo, Kapanewon Pleret, Bantul, dan telah ditetapkan sebagai Warisan Budaya Takbenda Indonesia pada tahun 2019. Sejumlah penuturan sejarah keluarga yang dihimpun dinas menyebutkan perintis usaha sate di Pasar Jejeran adalah Mbah Ambyah sekitar tahun 1940 hingga 1946. Usaha ini diteruskan generasi berikutnya, antara lain Pak Wakidi, Subari (Sate Klathak Pak Bari), serta Dzakiron (Sate Klathak Pak Pong) yang menurut wawancaranya di media mulai mewarisi resep kakeknya sejak dekade 1960-an. Mengenai asal nama klathak, terdapat beberapa versi cerita yang saling berbeda: pertama, menurut laporan Dinas Kebudayaan Bantul dan penuturan Pak Bari, nama itu berasal dari buah atau biji melinjo yang disebut klathak karena Mbah Ambyah dahulu berjualan di bawah pohon melinjo dan Pak Bari kecil mencari biji melinjo di sela membakar sate; kedua, menurut kajian akademik UDINUS dan informasi lapangan lain, kata klathak meniru bunyi klathak-klathak dari garam yang terbakar di atas bara; ketiga, sumber lain mengaitkannya dengan kata nglethak atau menggigit daging dari jeruji besi.",
+  "filosofi_atau_makna": "Kesederhanaan bumbu yang menonjolkan keaslian rasa daging kambing muda serta semangat usaha keluarga secara turun-temurun di Jejeran.",
+  "bahan": [
+   {
+    "nama": "Daging kambing muda (wedhus gembel usia sekitar 1 tahun)",
+    "takaran_umum": "",
+    "tampilan": "Potongan daging segar berwarna merah muda agak gelap dengan serat halus dan sedikit lemak"
+   },
+   {
+    "nama": "Garam",
+    "takaran_umum": "",
+    "tampilan": "Kristal putih sebagai bumbu utama pemberi rasa gurih alami"
+   },
+   {
+    "nama": "Bawang putih dan kemiri (bumbu siraman sate)",
+    "takaran_umum": "",
+    "tampilan": "Bumbu ulek yang dilarutkan dengan air untuk siraman sebelum pemanggangan"
+   },
+   {
+    "nama": "Bumbu kuah gulai pelengkap dan variasi bumbu lain (santan, bawang merah, jahe, daun jeruk, serai, cengkeh, kayu manis, jintan, air asam, jeruk limau, margarin, kecap manis)",
+    "takaran_umum": "",
+    "tampilan": "Kuah santan berwarna kuning kecokelatan berbumbu rempah hangat sebagai pendamping sajian sate"
+   }
+  ],
+  "alat_tradisional": [
+   "Jeruji besi sepeda (sebagai tusuk sate penghantar panas)",
+   "Pembakaran arang tradisional",
+   "Panci dan wajan",
+   "Pisau dan telenan",
+   "Baskom"
+  ],
+  "cara": [
+   {
+    "langkah": "Pilih daging kambing muda yang empuk, pisahkan lemak berlebih bila diinginkan, lalu potong-potong berukuran agak besar.",
+    "isyarat_visual": "Potongan daging tampak padat, berwarna merah segar, dan seragam ukurannya."
+   },
+   {
+    "langkah": "Tusukkan potongan daging kambing ke batang jeruji besi sepeda dengan jarak yang rapi.",
+    "isyarat_visual": "Deretan potongan daging menempel kokoh sepanjang batang besi ramping mengilap."
+   },
+   {
+    "langkah": "Haluskan bawang putih, kemiri, dan garam lalu larutkan dengan air sebagai bahan siraman bumbu sate.",
+    "isyarat_visual": "Terbentuk larutan bumbu berwarna putih keruh beraroma bawang putih segar."
+   },
+   {
+    "langkah": "Siapkan bara arang menyala pada pemanggangan, lalu letakkan tusukan sate di atas bara sambil dibolak-balik.",
+    "isyarat_visual": "Asap putih harum mulai mengepul dan terdengar bunyi gemeretak halus dari garam yang terkena panas."
+   },
+   {
+    "langkah": "Siram atau oleskan sate dengan larutan bumbu selama pemanggangan agar bagian dalam matang merata melalui panas jeruji besi.",
+    "isyarat_visual": "Permukaan daging berubah kecokelatan merata tanpa gosong berlebihan dan mengeluarkan sari daging mengilap."
+   },
+   {
+    "langkah": "Angkat sate setelah matang empuk hingga bagian dalam, lalu sajikan bersama nasi hangat dan semangkuk kuah gulai.",
+    "isyarat_visual": "Tusuk besi menyisakan jejak panggang kecokelatan pada daging yang berdampingan dengan kuah gulai kuning keemasan."
+   }
+  ],
+  "variasi": [
+   "Sate klathak daging murni tanpa lemak",
+   "Sate klathak disajikan bersama kuah gulai, tongseng, atau tengkleng kambing"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Sate Klathak Pak Pong",
+    "area": "Kawasan Jejeran, Wonokromo, Kapanewon Pleret, Kabupaten Bantul",
+    "catatan": "Salah satu pelopor populer generasi penerus usaha keluarga Jejeran sejak dekade 1960-an yang tercatat di laporan Dinas Kebudayaan Bantul dan media arus utama; status buka harus dicek ulang.",
+    "sumber_id": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "cara_menikmati": "Daging dilepaskan dari tusuk jeruji besi langsung di atas piring, disantap bersama nasi putih hangat, dan dicocol ke dalam kuah gulai gurih.",
+  "fakta": "Tusuk jeruji besi sepeda bukan sekadar gaya, melainkan berfungsi menghantarkan panas ke bagian dalam daging agar matang merata tanpa membakar luarnya.",
+  "visual": {
+   "wadah": "Piring makan keramik lonjong atau bulat berdampingan dengan mangkuk kecil berisi kuah gulai",
+   "komposisi": "Dari atas: dua hingga empat tusuk sate berbatang jeruji besi ramping menyilang diagonal di atas piring, masing-masing berisi empat sampai lima potong besar daging kambing panggang cokelat keemasan; di sisi kanan atas terdapat mangkuk kecil kuah gulai kuning kecokelatan dan gundukan nasi putih di sampingnya. Dari samping: potongan daging tebal menonjol dari batang besi tipis yang ujungnya melengkung khas jeruji sepeda.",
+   "palet": [
+    "cokelat panggang daging kambing #6e3b1e",
+    "abu metalik jeruji besi #8f9499",
+    "kuning kunyit kuah gulai #d6962c",
+    "putih nasi #f8f7f",
+    "hijau daun pisang alas #4b7333"
+   ],
+   "garnish": "Kuah gulai hangat di mangkuk pendamping",
+   "uap_atau_asap": "Asap tipis aroma panggangan arang masih mengepul dari daging panas",
+   "latar_tradisional": "Meja kayu panjang warung tradisional Bantul dengan tungku bara arang di latar belakang"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kajian Budaya: Sate Klathak",
+    "penerbit": "Dinas Kebudayaan Kabupaten Bantul",
+    "url": "https://disbud.bantulkab.go.id/storage/disbud/menu/498/Sate-Klatak.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Riwayat Sate Klatak Pak Pong, Belajar dari Kakek Sejak Usia 10 Tahun",
+    "penerbit": "SuaraJogja.id",
+    "url": "https://jogja.suara.com/read/2021/09/07/135250/riwayat-sate-klatak-pak-pong-belajar-dari-kakek-sejak-usia-10-tahun",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 3,
+    "judul": "Mengenal Pendiri Sate Klatak Pak Pong yang Legendaris",
+    "penerbit": "Liputan.com",
+    "url": "https://www.liputan6.com/lifestyle/read/2664977/mengenal-pendiri-sate-klatak-pak-pong-yang-legendaris",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 4,
+    "judul": "Analisis Makanan Tradisional Yogyakarta sebagai Daya Tarik Wisata Kuliner",
+    "penerbit": "Universitas Dian Nuswantoro",
+    "url": "https://publikasi.dinus.ac.id/unclle/article/view/4674/2444",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Bakpia Pathok",
+  "ejaan_lain": [
+   "Bakpia Pathuk",
+   "Bakpia Jogja"
+  ],
+  "slug": "bakpia-pathok",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Kue panggang isi kacang hijau lembut buah akulturasi budaya Tionghoa dan Jawa di Pathok.",
+  "rasa": "manis",
+  "jenis": "Oleh-oleh",
+  "ikon": "🥮",
+  "asal_usul": "Bakpia Pathok merupakan salah satu ikon oleh-oleh Yogyakarta yang telah tercatat sebagai Warisan Budaya Takbenda Indonesia serta diakui sebagai wujud akulturasi budaya Tionghoa dan Jawa. Mengutip buku Masakan Yogyakarta – Patut Diingat Selamanya yang dirujuk Badan Otorita Borobudur serta liputan media arus utama, kue ini berasal dari Tiongkok dengan nama tou luk pia yang berarti kue kacang hijau, sementara istilah bakpia dalam dialek Hokkien secara harfiah bermakna kue berisi daging (bak berarti daging, pia berarti kue). Di Yogyakarta, bakpia mulai diproduksi di kawasan Pathok sekitar tahun 1940 (liputan DetikFood dan Kompas) hingga 1948 (kutipan buku dalam Badan Otorita Borobudur) oleh perantau keturunan Tionghoa bernama Kwik Sun Kwok atau Kwik Sun Ko di tanah sewaan milik Niti Guritno. Agar sesuai selera dan kehalalan bagi mayoritas masyarakat Yogyakarta yang beragama Islam, isian daging serta minyak babi diganti dengan kacang hijau kupas. Pada dekade 1980-an, industri rumahan di Pathok berkembang pesat dengan merek bernomor, antara lain Bakpia Pathok 75 (dirintis Liem Bok Sing) dan Bakpia Pathok 25 (dirintis Tan Aris Nio, awalnya bernama Bakpia 38).",
+  "filosofi_atau_makna": "Melambangkan akulturasi harmonis budaya Tionghoa dan masyarakat Jawa di Yogyakarta melalui penyesuaian bahan lokal yang halal serta tradisi berbagi buah tangan bersama keluarga.",
+  "bahan": [
+   {
+    "nama": "Kacang hijau kupas (untuk isian)",
+    "takaran_umum": "125 gram",
+    "tampilan": "Biji kecil kuning pucat yang dikukus dan dihaluskan menjadi pasta kumbu lembut"
+   },
+   {
+    "nama": "Air (untuk isian dan kulit)",
+    "takaran_umum": "500 ml (isian) + secukupnya (kulit)",
+    "tampilan": "Cairan jernih"
+   },
+   {
+    "nama": "Gula pasir",
+    "takaran_umum": "25 gram (isian) + secukupnya (kulit)",
+    "tampilan": "Kristal putih manis"
+   },
+   {
+    "nama": "Gula merah",
+    "takaran_umum": "50 gram",
+    "tampilan": "Gula kelapa cokelat tua pemberi warna kecokelatan lembut dan aroma legit"
+   },
+   {
+    "nama": "Daun pandan",
+    "takaran_umum": "2 lembar",
+    "tampilan": "Helai daun hijau panjang beraroma wangi"
+   },
+   {
+    "nama": "Vanili bubuk dan garam",
+    "takaran_umum": "1/2 sendok teh vanili, garam secukupnya",
+    "tampilan": "Serbuk halus putih"
+   },
+   {
+    "nama": "Tepung terigu (untuk kulit)",
+    "takaran_umum": "250 gram",
+    "tampilan": "Serbuk halus putih gading"
+   },
+   {
+    "nama": "Minyak goreng dan margarin",
+    "takaran_umum": "2 sendok makan minyak (isian) + secukupnya (kulit) serta margarin olesan loyang",
+    "tampilan": "Cairan kuning jernih dan lemak kuning padat"
+   }
+  ],
+  "alat_tradisional": [
+   "Kukusan (dandang)",
+   "Alat penumbuk atau penggiling kacang hijau",
+   "Wajan dan pengaduk",
+   "Loyang pemanggang",
+   "Oven pemanggang"
+  ],
+  "cara": [
+   {
+    "langkah": "Cuci bersih kacang hijau lalu rendam selama sekitar satu jam dan tiriskan.",
+    "isyarat_visual": "Biji kacang hijau tampak sedikit mengembang dan biji yang bagus tenggelam di dasar air."
+   },
+   {
+    "langkah": "Kukus kacang hijau hingga empuk selama kurang lebih satu jam, kemudian tumbuk atau haluskan sampai lembut.",
+    "isyarat_visual": "Terbentuk massa kacang hijau halus, lembut, dan berwarna kuning pucat."
+   },
+   {
+    "langkah": "Masak kacang hijau halus bersama gula pasir, gula merah, garam, vanili, daun pandan, dan sedikit minyak hingga kalis serta agak kering menjadi kumbu.",
+    "isyarat_visual": "Adonan isian menggumpal padat, tidak lengket di wajan, dan beraroma harum manis."
+   },
+   {
+    "langkah": "Campurkan tepung terigu, air hangat, gula pasir, dan minyak goreng lalu aduk atau giling hingga adonan kulit kalis, kemudian bagi menjadi bola-bola kecil.",
+    "isyarat_visual": "Adonan kulit tampak lentur, licin, berlapis tipis, dan mudah dipipihkan."
+   },
+   {
+    "langkah": "Pipihkan bola adonan kulit membentuk lingkaran, letakkan bulatan isian kumbu kacang hijau di tengah, lalu tutup dan bentuk bulat pipih.",
+    "isyarat_visual": "Terbentuk bulatan kue pipih rapi berukuran satu hingga dua gigitan dengan permukaan mulus."
+   },
+   {
+    "langkah": "Susun adonan bakpia di atas loyang beroles margarin dan panggang di dalam oven selama sekitar sepuluh menit.",
+    "isyarat_visual": "Kulit luar berubah warna menjadi putih kekuningan dengan bercak panggang cokelat keemasan di sisi atas dan bawah."
+   }
+  ],
+  "variasi": [
+   "Bakpia klasik isi kacang hijau",
+   "Bakpia isi rasa modern (keju, cokelat, kumbu hitam, durian)"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Bakpia Pathok 25",
+    "area": "Kawasan Pathok (belakang Malioboro), Ngampilan, Kota Yogyakarta",
+    "catatan": "Berawal dari nama Bakpia 38 oleh Tan Aris Nio sebelum berganti nama pada 1980-an menjadi salah satu produsen bakpia terbesar di Yogyakarta; status buka harus dicek ulang.",
+    "sumber_id": [
+     4,
+     6
+    ]
+   },
+   {
+    "nama": "Bakpia Pathok 75",
+    "area": "Jalan Pathuk, Ngampilan, Kota Yogyakarta",
+    "catatan": "Salah satu merek bakpia tertua yang dirintis Liem Bok Sing dan dikenal memiliki kulit tipis berlapis serta ukuran seragam; status buka harus dicek ulang.",
+    "sumber_id": [
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "cara_menikmati": "Dinikmati langsung selagi hangat maupun pada suhu ruang sebagai teman minum teh atau kopi, serta umum dibawa dalam kotak sebagai oleh-oleh.",
+  "fakta": "Angka di belakang merek bakpia (seperti 75) merujuk nomor rumah di Pathok, sedangkan angka 25 dipilih pendirinya agar berbeda dari merek lain.",
+  "visual": {
+   "wadah": "Piring keramik kecil atau kotak karton bersekat berisi susunan bakpia",
+   "komposisi": "Dari atas: empat buah bakpia bulat pipih berdiameter sekitar 4-5 cm tersusun rapat, dengan satu buah terbelah dua di depan memperlihatkan kulit tipis berlapis serta isian pasta kacang hijau kekuningan padat di dalamnya. Dari samping: bentuk silinder pendek agak menggembung setinggi sekitar 2 cm dengan bagian atas dan bawah datar berwarna kecokelatan panggang.",
+   "palet": [
+    "krem pucat kulit bakpia #f2e1bd",
+    "cokelat panggang permukaan #b5773c",
+    "kuning pucat kumbu kacang hijau #d9b85f",
+    "hijau daun pandan dekorasi #4c7d3c"
+   ],
+   "garnish": "Remah tipis kulit panggang yang renyah di sekitar belahan bakpia",
+   "uap_atau_asap": "Tidak ada asap; uap sangat samar jika baru keluar dari oven",
+   "latar_tradisional": "Piring saji dan teko teh kayu atau keramik di atas meja kayu kawasan Pathok"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kuliner Tradisional: Bakpia",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://jogjabudaya.jogjaprov.go.id/pencarian/hasil/32/1941",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   },
+   {
+    "id": 3,
+    "judul": "Sejarah Bakpia Yogyakarta, Kuliner Ikonik Hasil Akulturasi Budaya Sejak 1940",
+    "penerbit": "DetikFood",
+    "url": "https://food.detik.com/info-kuliner/d-8564767/sejarah-bakpia-yogyakarta-kuliner-ikonik-hasil-akulturasi-budaya-sejak-1940",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 4,
+    "judul": "Bakpia Pathok 25 Yogya, Makanan Khas dengan Rasa Melegenda",
+    "penerbit": "Badan Otorita Borobudur, Kementerian Pariwisata",
+    "url": "https://bob.kemenpar.go.id/271088-bakpia-pathok-25-yogya-makanan-khas-dengan-rasa-melegenda/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 5,
+    "judul": "Bakpia Awalnya Berisi Daging, Kenapa Kini Identik dengan Kacang Hijau?",
+    "penerbit": "Kompas.com",
+    "url": "https://www.kompas.com/food/read/2026/09/24/180000475/bakpia-awalnya-berisi-daging-kenapa-kini-identik-dengan-kacang-hijau-ini?page=all",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 6,
+    "judul": "Sama-Sama Pakai Nomor Rumah, Ini Bedanya Bakpia Pathuk 25 dan Bakpia 75",
+    "penerbit": "SuaraJogja.id",
+    "url": "https://jogja.suara.com/read/2021/04/09/160333/sama-sama-pakai-nomor-rumah-ini-bedanya-bakpia-pathuk-25-dan-bakpia-75",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Wedang Uwuh",
+  "ejaan_lain": [
+   "Wedhang Uwuh"
+  ],
+  "slug": "wedang-uwuh",
+  "wilayah": "bantul",
+  "tagline": "Minuman rempah hangat berwarna merah secang beraroma dedaunan kering khas Imogiri.",
+  "rasa": "rempah",
+  "jenis": "Minuman",
+  "ikon": "🍵",
+  "asal_usul": "Dokumentasi resmi Dinas Kebudayaan DIY dan Kementerian Pendidikan dan Kebudayaan mencatat wedang uwuh sebagai minuman penyegar tradisional yang berasal dari kawasan Imogiri, Kabupaten Bantul, serta telah ditetapkan sebagai Warisan Budaya Takbenda Indonesia. Dalam bahasa Jawa, wedang berarti minuman hangat dan uwuh berarti sampah; sebutan tersebut merujuk pada tampilannya saat berbagai dedaunan, kayu, dan rempah kering tercampur dalam wadah sehingga menyerupai kumpulan sampah. Menurut cerita lisan yang populer dan dirujuk dalam artikel Fakultas Farmasi UGM serta media arus utama, wedang uwuh konon bermula pada masa pemerintahan Raja Mataram Islam Sultan Agung (diperkirakan sekitar tahun 1630). Konon, suatu malam yang dingin di Imogiri, Sultan Agung meminta abdi dalem menyiapkan wedang secang; angin malam lalu menerbangkan dedaunan dan ranting kering—termasuk daun cengkih sebagaimana dikutip dari buku Kuliner Yogyakarta karya Murdijati Gardjito dkk. (2017)—ke dalam wadah minuman tersebut. Karena rasanya hangat dan nikmat, sang raja meminta abdinya meracik ulang campuran serupa. Catatan tertulis primer dari era Sultan Agung mengenai peristiwa tersebut belum terverifikasi dalam sumber yang diakses.",
+  "filosofi_atau_makna": "Menunjukkan kearifan pengobatan herbal Jawa bahwa bahan alam sederhana di lingkungan sekitar—meski tampak seperti dedaunan kering atau uwuh—bermanfaat menghangatkan tubuh dan menjaga kesehatan.",
+  "bahan": [
+   {
+    "nama": "Jahe",
+    "takaran_umum": "",
+    "tampilan": "Rimpang berwarna krem kekuningan yang dibakar lalu dimemarkan atau ditumbuk kasar"
+   },
+   {
+    "nama": "Kayu secang (Caesalpinia sappan)",
+    "takaran_umum": "",
+    "tampilan": "Serutan kayu tipis berwarna cokelat kemerahan yang mewarnai air menjadi merah cerah"
+   },
+   {
+    "nama": "Daun cengkih dan batang atau bunga cengkih kering",
+    "takaran_umum": "",
+    "tampilan": "Daun kering kecokelatan serta kuncup atau batang cengkih cokelat tua beraroma tajam hangat"
+   },
+   {
+    "nama": "Kayu manis atau daun kayu manis kering",
+    "takaran_umum": "",
+    "tampilan": "Kulit kayu cokelat kemerahan atau daun kering aromatik"
+   },
+   {
+    "nama": "Daun pala kering",
+    "takaran_umum": "",
+    "tampilan": "Helai daun kering berwarna cokelat muda kehijauan"
+   },
+   {
+    "nama": "Gula batu",
+    "takaran_umum": "Sesuai selera (boleh ditambahkan atau tidak)",
+    "tampilan": "Bongkahan kristal gula berwarna putih bening atau kekuningan"
+   },
+   {
+    "nama": "Air",
+    "takaran_umum": "",
+    "tampilan": "Cairan jernih yang berubah menjadi merah rubi bening saat direbus bersama secang"
+   }
+  ],
+  "alat_tradisional": [
+   "Panci atau cerek perebus (atau gelas seduh tahan panas)",
+   "Alat penumbuk untuk mememarkan jahe",
+   "Saringan",
+   "Sendok pengaduk"
+  ],
+  "cara": [
+   {
+    "langkah": "Kupas atau bersihkan rimpang jahe, lalu bakar sebentar dan tumbuk kasar atau memarkan.",
+    "isyarat_visual": "Rimpang jahe tampak memar agak pecah dengan aroma pedas hangat yang keluar."
+   },
+   {
+    "langkah": "Masukkan jahe geprek beserta seluruh racikan rempah kering (kayu secang, cengkih, kayu manis, dan daun pala) ke dalam panci berisi air.",
+    "isyarat_visual": "Tumpukan serutan kayu dan daun kering tampak menyebar di dalam air."
+   },
+   {
+    "langkah": "Rebus campuran rempah dengan api sedang selama sekitar 10 menit (atau seduh langsung menggunakan air mendidih).",
+    "isyarat_visual": "Air perlahan berubah dari bening menjadi merah jernih menyerupai warna rubi."
+   },
+   {
+    "langkah": "Tambahkan bongkahan gula batu apabila menginginkan rasa manis sesuai selera.",
+    "isyarat_visual": "Kristal gula batu perlahan larut di dasar wadah saat diaduk."
+   },
+   {
+    "langkah": "Saring air rebusan ke dalam gelas saji, atau tuangkan langsung tanpa disaring untuk tampilan khas wedang uwuh.",
+    "isyarat_visual": "Pada sajian tanpa saring, dedaunan kering dan serutan kayu secang melayang di dalam cairan merah hangat."
+   },
+   {
+    "langkah": "Sajikan wedang uwuh selagi masih hangat agar aroma rempah terasa optimal.",
+    "isyarat_visual": "Uap hangat mengepul membawa aroma perpaduan jahe, cengkih, dan kayu manis."
+   }
+  ],
+  "variasi": [
+   "Wedang uwuh rebusan langsung (tanpa disaring)",
+   "Wedang uwuh saring atau kemasan racikan kering siap seduh",
+   "Wedang uwuh dingin dengan tambahan es batu"
+  ],
+  "tempat_mencicipi": [],
+  "cara_menikmati": "Diminum hangat perlahan pada malam hari atau saat cuaca dingin, baik bersama ampas rempah di gelas maupun setelah disaring, dengan atau tanpa gula batu.",
+  "fakta": "Warna merah alami wedang uwuh berasal dari serutan kayu secang, dan versi racikan keringnya awet berbulan-bulan sebagai oleh-oleh khas Imogiri.",
+  "visual": {
+   "wadah": "Gelas kaca bening bertangkai atau gelas belimbing tebal agar warna merah dan dedaunan terlihat jelas",
+   "komposisi": "Dari atas: cairan bening berwarna merah rubi terang berisi tumpukan acak serutan kayu secang, helai daun cengkih serta daun pala kecokelatan yang melayang, satu potong jahe geprek di dasar gelas, dan batang cengkih serta kayu manis kecil. Dari samping: lapisan warna merah jernih tampak mencolok di dalam gelas kaca dengan kristal gula batu setengah larut di dasar dan daun kering mengambang di permukaan.",
+   "palet": [
+    "merah rubi secang #a81c",
+    "merah tua dasar gelas #6e0e",
+    "cokelat daun kering #734d2c",
+    "kuning pucat jahe geprek #e0c",
+    "putih bening gula batu #f2f4f"
+   ],
+   "garnish": "Potongan kayu manis atau daun kering alami yang mengapung di permukaan",
+   "uap_atau_asap": "Kepulan uap hangat melengkung naik dari bibir gelas kaca",
+   "latar_tradisional": "Alas tatakan bambu atau kayu di meja angkringan malam hari dengan penerangan temaram"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kuliner Tradisional: Wedang Uwuh",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://jogjabudaya.jogjaprov.go.id/pencarian/hasil/32/2090",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Kuliner Yogyakarta (halaman 45)",
+    "penerbit": "Kementerian Pendidikan dan Kebudayaan (Repositori Kemendikdasmen)",
+    "url": "https://repositori.kemendikdasmen.go.id/5451/1/36.%20Isi%20dan%20Sampul%20Kuliner%20Yogyakarta.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 3,
+    "judul": "Wedang Uwuh, Minuman Tradisional Kesehatan Sejak Zaman Dulu",
+    "penerbit": "Kanal Pengetahuan Fakultas Farmasi Universitas Gadjah Mada",
+    "url": "https://kanalpengetahuan.farmasi.ugm.ac.id/2023/04/14/wedang-uwuh-minuman-tradisional-kesehatan-sejak-zaman-dulu/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   },
+   {
+    "id": 4,
+    "judul": "Sejarah Wedang Uwuh, Minuman Tradisional dari Bantul Yogyakarta",
+    "penerbit": "Kompas.com",
+    "url": "https://www.kompas.com/food/read/2022/03/06/100700475/sejarah-wedang-uwuh-minuman-tradisional-dari-bantul-yogyakarta",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 5,
+    "judul": "Asal-Usul Wedang Uwuh Khas Imogiri, Diperkirakan Ada Sejak Tahun 1630",
+    "penerbit": "IDN Times Jogja",
+    "url": "https://jogja.idntimes.com/food/dining-guide/asal-usul-wedang-uwuh-khas-imogiri-diperkirakan-ada-sejak-tahun-1630-00-w513j-yy6g79",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Oseng Mercon",
+  "ejaan_lain": [
+   "Oseng-Oseng Mercon"
+  ],
+  "slug": "oseng-mercon",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Tumis tetelan dan kikil sapi ekstra cabai rawit dengan sensasi pedas meledak di mulut.",
+  "rasa": "pedas",
+  "jenis": "Makanan berat",
+  "ikon": "🌶️",
+  "asal_usul": "Berbeda dari kebanyakan kuliner Yogyakarta yang identik dengan cita rasa manis, oseng-oseng mercon tampil sebagai tumisan super pedas berbahan kikil, koyor, gajih, kulit, dan tulang muda sapi. Menurut dokumentasi resmi Dinas Pariwisata DIY serta buku Jejak Rasa dari Yogyakarta (2018), pelopor hidangan ini adalah Warung Oseng-Oseng Mercon Bu Narti di Jalan KH Ahmad Dahlan, Yogyakarta. Berdasarkan liputan media arus utama DetikJogja dan IDN Times Jogja, usaha yang dirintis oleh Sunarti atau Bu Narti tersebut mulai eksis sejak tahun 1997. Awal mula resepnya berawal saat Hari Raya Iduladha ketika terdapat banyak koyor dan tetelan sapi; bahan tersebut lalu diolah bersama potongan cabai rawit merah dalam jumlah melimpah dan dijajakan di warung ramesan orang tuanya. Karena menu itu sangat diminati pembeli, Sunarti mengembangkan resepnya dan memasarkannya lebih luas hingga populer di kalangan seniman serta budayawan sebagai kuliner malam Yogyakarta. Adapun nama mercon—berarti petasan dalam bahasa Jawa—merupakan pemberian dari budayawan Emha Ainun Najib atau Cak Nun untuk menggambarkan sensasi pedas yang meledak di mulut.",
+  "filosofi_atau_makna": "Menunjukkan sisi lain keberagaman selera kuliner Yogyakarta yang berani keluar dari stereotipe serba manis melalui kreativitas pengolahan bagian daging sapi pelengkap.",
+  "bahan": [
+   {
+    "nama": "Tetelan daging sapi (koyor, kikil, gajih, kulit, otot, dan tulang muda)",
+    "takaran_umum": "500 gram",
+    "tampilan": "Potongan kecil daging berlemak dan berotot kenyal berwarna cokelat kemerahan setelah dimasak"
+   },
+   {
+    "nama": "Cabai rawit merah",
+    "takaran_umum": "200 gram",
+    "tampilan": "Cabai kecil berwarna merah menyala hingga oranye yang mendominasi tampilan tumisan"
+   },
+   {
+    "nama": "Bawang merah",
+    "takaran_umum": "7 buah",
+    "tampilan": "Umbi lapis kecil berwarna ungu kemerahan"
+   },
+   {
+    "nama": "Bawang putih",
+    "takaran_umum": "4 siung",
+    "tampilan": "Siung putih kekuningan"
+   },
+   {
+    "nama": "Daun salam",
+    "takaran_umum": "2 lembar",
+    "tampilan": "Daun hijau tua hingga kecokelatan"
+   },
+   {
+    "nama": "Minyak goreng",
+    "takaran_umum": "3 sendok makan",
+    "tampilan": "Cairan kuning keemasan jernih yang membuat hasil akhir tampak berminyak"
+   },
+   {
+    "nama": "Garam, serta pelengkap merica, gula merah, dan lengkuas (pada variasi buku resep)",
+    "takaran_umum": "1 sendok teh garam (pelengkap lain secukupnya)",
+    "tampilan": "Kristal garam putih serta potongan lengkuas dan gula merah cokelat"
+   }
+  ],
+  "alat_tradisional": [
+   "Wajan besi besar",
+   "Panci perebus daging",
+   "Cobek dan ulekan",
+   "Spatula atau sutil",
+   "Pisau dan telenan",
+   "Kompor atau tungku"
+  ],
+  "cara": [
+   {
+    "langkah": "Rebus tetelan, kikil, dan koyor sapi di dalam panci hingga empuk, lalu tiriskan dan iris berukuran kecil.",
+    "isyarat_visual": "Tekstur kikil dan koyor tampak lentur agak bening dan mudah diiris dengan pisau."
+   },
+   {
+    "langkah": "Masukkan cabai rawit merah, bawang merah, bawang putih, dan garam ke dalam wajan bersama setengah gelas air, lalu ungkep hingga air menyusut.",
+    "isyarat_visual": "Cabai dan bawang menjadi layu lunak sehingga lebih mudah dilumatkan tanpa bau langu."
+   },
+   {
+    "langkah": "Haluskan bumbu cabai dan bawang yang telah diungkep hingga bertekstur agak kasar.",
+    "isyarat_visual": "Terbentuk sambal berwarna merah menyala penuh biji cabai rawit."
+   },
+   {
+    "langkah": "Panaskan minyak goreng dalam wajan, lalu tumis bumbu halus bersama daun salam hingga harum matang.",
+    "isyarat_visual": "Minyak berubah merah menyala dan uap pedas yang menyengat mulai tercium."
+   },
+   {
+    "langkah": "Masukkan irisan tetelan, kikil, dan koyor sapi (beserta sedikit gula merah, merica, atau lengkuas pada variasi resep) ke dalam tumisan bumbu.",
+    "isyarat_visual": "Potongan tetelan terbalut merata oleh pasta cabai merah berminyak."
+   },
+   {
+    "langkah": "Aduk terus hingga bumbu meresap sempurna dan kuah menyusut berminyak, lalu angkat untuk disajikan.",
+    "isyarat_visual": "Tampak tumisan daging berkilau minyak merah tua dengan sebaran biji cabai rawit di seluruh bagian."
+   }
+  ],
+  "variasi": [
+   "Oseng mercon koyor dan kikil klasik",
+   "Oseng mercon dengan tambahan gula merah, lengkuas, dan merica"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Oseng-Oseng Mercon Bu Narti",
+    "area": "Jalan KH. Ahmad Dahlan No. 107, Notoprajan, Kemantren Ngampilan, Kota Yogyakarta",
+    "catatan": "Pelopor pertama oseng-oseng mercon di Yogyakarta sejak 1997 dan pemilik nama yang diberikan oleh Cak Nun; status buka harus dicek ulang.",
+    "sumber_id": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "cara_menikmati": "Disajikan hangat bersama nasi putih pulen untuk meredam sengatan pedas dan dapat dipadukan dengan lauk tambahan seperti telur atau gorengan.",
+  "fakta": "Nama oseng mercon diberikan oleh budayawan Emha Ainun Najib (Cak Nun) untuk menggambarkan sensasi pedas cabai rawit pada tumisan koyor rintisan Bu Narti.",
+  "visual": {
+   "wadah": "Piring keramik putih bulat atau mangkuk datar beralas kertas minyak atau daun pisang",
+   "komposisi": "Dari atas: setengah bagian piring diisi gundukan nasi putih bersih dan setengah lainnya diisi tumpukan oseng-oseng tetelan koyor berlumur sambal cabai merah berminyak dengan genangan tipis minyak cabai di pinggirnya serta satu lembar daun salam terselip. Dari samping: potongan kenyal kikil dan gajih tampak mengilap merah tua dengan butiran biji cabai rawit menempel padat.",
+   "palet": [
+    "merah cabai menyala #c92418",
+    "merah tua minyak cabai #8a1810",
+    "cokelat daging tetelan #6e3d",
+    "krem bening kikil dan gajih #d9b88f",
+    "putih nasi #f8f7f"
+   ],
+   "garnish": "Lembar daun salam matang dan biji cabai rawit merah yang tersebar merata",
+   "uap_atau_asap": "Uap hangat tipis naik dari tumisan berminyak yang baru diangkat dari wajan",
+   "latar_tradisional": "Meja warung tenda malam di tepi jalan Yogyakarta dengan segelas minuman dingin di samping"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Oseng-Oseng Mercon Bu Narti",
+    "penerbit": "Dinas Pariwisata Daerah Istimewa Yogyakarta (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/12835/oseng-oseng-mercon-bu-narti/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   },
+   {
+    "id": 3,
+    "judul": "Oseng Mercon Makanan Pedas Khas Jogja: Sejarah, Tempat Makan, dan Resepnya",
+    "penerbit": "DetikJogja",
+    "url": "https://www.detik.com/jogja/kuliner/d-7506192/oseng-mercon-makanan-pedas-khas-jogja-sejarah-tempat-makan-dan-resepnya",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 4,
+    "judul": "Oseng Mercon Bu Narti, Kuliner Malam Jogja yang Bikin Melek Mata",
+    "penerbit": "IDN Times Jogja",
+    "url": "https://jogja.idntimes.com/food/dining-guide/oseng-mercon-bu-narti-kuliner-malam-jogja-yang-bikin-melek-mata-00-5fz5v-ttns14",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Kipo",
+  "ejaan_lain": [
+   "Kue Kipo"
+  ],
+  "slug": "kipo",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Kue hijau kecil dari ketan berisian kelapa gula jawa panggang daun pisang khas Kotagede.",
+  "rasa": "manis",
+  "jenis": "Kue",
+  "ikon": "🥟",
+  "asal_usul": "Dokumentasi resmi Dinas Kebudayaan Daerah Istimewa Yogyakarta mencatat kue kipo sebagai jajanan tradisional khas Kotagede yang telah ditetapkan sebagai Warisan Budaya Takbenda Indonesia pada tahun 2019. Kue mungil berbentuk lonjong agak pipih berwarna hijau alami dari daun pandan atau daun suji ini terbuat dari tepung ketan berisi enten-enten (parutan kelapa muda dan gula jawa cair) yang dipanggang di wajan beralas daun pisang. Mengenai asal-usul namanya, menurut cerita yang banyak beredar dan dikutip dalam publikasi Dinas Kebudayaan DIY serta kajian akademik, kata kipo berasal dari akronim ungkapan bahasa Jawa iki opo (artinya ini apa) yang sering diucapkan ketika orang bertanya tentang jajanan tersebut. Dalam cerita lisan yang dikutip pada artikel resmi pemerintah daerah, kipo konon sudah dikenal sejak abad ke-16 pada masa Kerajaan Mataram (bahkan sebagian artikel menyebut sejak zaman Mataram Kuno) sebagai makanan kegemaran bangsawan dan Sultan Agung. Sementara itu, fakta sejarah modern yang terdokumentasi mencatat bahwa kue ini sempat punah sebelum kembali dibuat oleh Mbah Mangun Irono bersama putranya, Djito Suharjo, pada tahun 1946.",
+  "filosofi_atau_makna": "Melambangkan keharmonisan rasa alami serta ketekunan pelestarian warisan kuliner rakyat Kotagede yang berhasil dihidupkan kembali dari ambang kepunahan.",
+  "bahan": [
+   {
+    "nama": "Tepung ketan",
+    "takaran_umum": "",
+    "tampilan": "Serbuk putih halus pembentuk kulit kue yang lembut dan sedikit kenyal"
+   },
+   {
+    "nama": "Santan",
+    "takaran_umum": "",
+    "tampilan": "Cairan putih keruh pengikat adonan kulit ketan"
+   },
+   {
+    "nama": "Daun suji dan daun pandan",
+    "takaran_umum": "",
+    "tampilan": "Daun hijau yang diambil sarinya sebagai pewarna hijau alami dan pemberi aroma wangi"
+   },
+   {
+    "nama": "Kelapa muda parut (untuk enten-enten)",
+    "takaran_umum": "",
+    "tampilan": "Parutan daging kelapa muda berwarna putih bersih bertekstur lembut"
+   },
+   {
+    "nama": "Gula jawa dan gula pasir",
+    "takaran_umum": "",
+    "tampilan": "Gula kelapa cokelat yang dicairkan bersama kelapa parut menjadi isian legit berwarna cokelat"
+   },
+   {
+    "nama": "Daun pisang",
+    "takaran_umum": "Secukupnya sebagai alas panggang",
+    "tampilan": "Lembaran daun hijau yang berubah kecokelatan hangus saat dipanggang untuk memberi aroma khas"
+   }
+  ],
+  "alat_tradisional": [
+   "Wajan gerabah datar (tanah liat)",
+   "Cobek dan muntu",
+   "Baskom",
+   "Pisau dan telenan",
+   "Kompor atau anglo"
+  ],
+  "cara": [
+   {
+    "langkah": "Masak parutan kelapa muda bersama gula jawa yang dicairkan hingga tercampur rata menjadi isian enten-enten yang legit.",
+    "isyarat_visual": "Kelapa parut berubah warna menjadi cokelat keemasan mengilap dan beraroma manis gula jawa."
+   },
+   {
+    "langkah": "Haluskan atau tumbuk daun suji dan daun pandan menggunakan cobek dan muntu untuk mengambil air sarinya sebagai pewarna dan pewangi alami.",
+    "isyarat_visual": "Terkumpul cairan hijau pekat beraroma harum daun pandan."
+   },
+   {
+    "langkah": "Campurkan tepung ketan dengan santan, sedikit gula pasir, dan air perasan daun suji-pandan lalu uleni hingga kalis.",
+    "isyarat_visual": "Adonan kulit menjadi lentur, lembut, dan berwarna hijau merata."
+   },
+   {
+    "langkah": "Ambil sejumput adonan hijau, pipihkan, beri isian enten-enten di tengah, lalu lipat membentuk lonjong agak pipih berukuran kecil.",
+    "isyarat_visual": "Terbentuk kue mungil lonjong dengan tepian rapat tertutup."
+   },
+   {
+    "langkah": "Alasi permukaan wajan gerabah datar dengan lembaran daun pisang, lalu tata adonan kipo di atasnya.",
+    "isyarat_visual": "Kue hijau tersusun rapi di atas permukaan daun pisang hijau yang mulai memanas."
+   },
+   {
+    "langkah": "Panggang kue di atas wajan beralas daun pisang sambil dibalik hingga matang merata dan beraroma panggangan khas.",
+    "isyarat_visual": "Bagian luar kue menampilkan bercak cokelat kehitaman tipis bekas panggangan daun pisang dengan aroma harum panggangan."
+   }
+  ],
+  "variasi": [
+   "Kipo panggang klasik isi enten-enten kelapa gula jawa"
+  ],
+  "tempat_mencicipi": [],
+  "cara_menikmati": "Dimakan utuh dalam satu hingga dua gigitan selagi hangat atau suhu ruang sebagai camilan manis pendamping teh tawar.",
+  "fakta": "Sempat nyaris punah, kue kipo Kotagede kembali dibuat pada 1946 oleh Mbah Mangun Irono dan Djito Suharjo, lalu ditetapkan sebagai WBTb pada 2019.",
+  "visual": {
+   "wadah": "Piring anyaman atau alas daun pisang di atas piring keramik kecil",
+   "komposisi": "Dari atas: enam hingga delapan buah kue kipo berukuran mungil lonjong agak pipih tersusun melingkar di atas potongan daun pisang; satu buah terbuka sedikit di bagian tengah memperlihatkan isian cokelat gelap enten-enten kelapa. Dari samping: kue tampak pipih setebal sekitar 1 cm dengan bintik panggang kecokelatan di permukaan kulit hijau lembutnya.",
+   "palet": [
+    "hijau pandan kipo #5e944b",
+    "cokelat panggang bercak kulit #4f311b",
+    "cokelat tua enten-enten #633418",
+    "hijau tua daun pisang panggang #3f5e2c"
+   ],
+   "garnish": "Bercak gosong panggangan alami dari kontak dengan daun pisang panas",
+   "uap_atau_asap": "Asap tipis sangat halus jika disajikan baru matang dari wajan gerabah",
+   "latar_tradisional": "Wajan gerabah beralas daun pisang atau meja kayu klasik di kampung tua Kotagede"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Kue Kipo (Iki Opo?) Cemilan Manis Khas Kotagede",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1593-kue-kipo-iki-opo-cemilan-manis-khas-kotagede",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "5 Jajanan Khas Kotagede yang Paling Sering Dicari Wisatawan",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1386-5-jajanan-khas-kotagede-yang-paling-sering-dicari-wisatawan",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 3,
+    "judul": "Kuliner Penuh Makna Khas Kotagede",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://budaya.jogjaprov.go.id/berita/detail/1771-kuliner-penuh-makna-khas-kotagede",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 4,
+    "judul": "Analisis Makanan Tradisional Yogyakarta sebagai Daya Tarik Wisata Kuliner",
+    "penerbit": "Universitas Dian Nuswantoro",
+    "url": "https://publikasi.dinus.ac.id/unclle/article/view/4674/2444",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Geplak",
+  "ejaan_lain": [
+   "Geplak Bantul"
+  ],
+  "slug": "geplak",
+  "wilayah": "bantul",
+  "tagline": "Camilan manis bulat warna-warni dari parutan kelapa dan gula khas Kabupaten Bantul.",
+  "rasa": "manis",
+  "jenis": "Oleh-oleh",
+  "ikon": "🍬",
+  "asal_usul": "Geplak adalah kudapan tradisional berbahan utama kelapa muda parut dan gula yang berasal dari Kabupaten Bantul serta tercantum dalam daftar Warisan Budaya Takbenda Indonesia (media lokal menyebut penetapannya berlangsung pada 2010 oleh Kemendikbud). Kajian akademik kuliner Yogyakarta menelusuri kemunculan geplak hingga era kolonial Belanda pada abad ke-19. Terciptanya makanan ini berkaitan erat dengan kondisi ekonomi serta geografis Bantul kala itu: di wilayah tersebut banyak berdiri pabrik gula tebu, sementara letak Bantul yang dekat dengan kawasan pantai menghasilkan pasokan kelapa melimpah. Perpaduan ketersediaan gula dan kelapa dimanfaatkan masyarakat untuk menciptakan geplak sebagai makanan alternatif pengganti pangan pokok pada masa itu. Dalam buku Jejak Rasa dari Yogyakarta (2018), dijelaskan bahwa penggunaan gula berkadar sangat tinggi bertindak sebagai pemanis sekaligus pengawet alami melalui sifat higroskopis yang menyerap kandungan air sehingga menghambat pertumbuhan bakteri. Hingga kini, geplak lazim dikemas dalam besek anyaman bambu dan menjadi buah tangan khas Bantul.",
+  "filosofi_atau_makna": "Mencerminkan kreativitas pangan masyarakat Bantul dalam memaksimalkan potensi hasil bumi lokal (kelapa dan gula) menjadi camilan awet tanpa bahan pengawet sintetis.",
+  "bahan": [
+   {
+    "nama": "Kelapa muda parut",
+    "takaran_umum": "",
+    "tampilan": "Parutan daging kelapa segar berwarna putih bersih berserat halus"
+   },
+   {
+    "nama": "Air kelapa",
+    "takaran_umum": "",
+    "tampilan": "Cairan jernih untuk merendam daging kelapa guna mengurangi kadar minyaknya"
+   },
+   {
+    "nama": "Gula pasir dan atau gula jawa",
+    "takaran_umum": "",
+    "tampilan": "Kristal putih manis atau gula kelapa cokelat yang menentukan warna akhir dan daya tahan geplak"
+   },
+   {
+    "nama": "Tepung beras",
+    "takaran_umum": "",
+    "tampilan": "Serbuk putih sangat halus sebagai bahan tambahan pada resep varian tertentu"
+   },
+   {
+    "nama": "Garam",
+    "takaran_umum": "Secukupnya",
+    "tampilan": "Kristal putih halus penyeimbang rasa manis"
+   },
+   {
+    "nama": "Pasta perasa dan pewarna (pandan, stroberi, lemon)",
+    "takaran_umum": "Secukupnya",
+    "tampilan": "Pewarna pangan pemberi warna hijau, merah muda, dan kuning cerah pada varian gula pasir"
+   }
+  ],
+  "alat_tradisional": [
+   "Wajan masak",
+   "Baskom",
+   "Spatula pengaduk",
+   "Alat pemarut kelapa",
+   "Pisau dan telenan",
+   "Besek anyaman bambu (untuk kemasan tradisional)"
+  ],
+  "cara": [
+   {
+    "langkah": "Rendam daging buah kelapa muda dalam air kelapa hingga kandungan minyaknya hilang agar geplak tidak mudah tengik.",
+    "isyarat_visual": "Potongan daging kelapa putih bersih terendam dalam air kelapa yang agak keruh."
+   },
+   {
+    "langkah": "Cuci bersih daging kelapa yang sudah direndam, lalu parut hingga halus.",
+    "isyarat_visual": "Tumpukan parutan kelapa tampak putih cerah, ringan, dan tidak berminyak."
+   },
+   {
+    "langkah": "Panaskan gula pasir atau gula jawa hingga larut mendidih, lalu masukkan parutan kelapa dan sedikit garam (serta tepung beras bila memakai variasi resep tersebut).",
+    "isyarat_visual": "Parutan kelapa menyatu dalam sirup gula panas yang mengental."
+   },
+   {
+    "langkah": "Tambahkan varian warna dan perasa seperti pandan, stroberi, atau lemon saat proses pemasakan berlangsung.",
+    "isyarat_visual": "Adonan kelapa berubah warna merata menjadi hijau, merah muda, kuning, atau cokelat alami gula jawa."
+   },
+   {
+    "langkah": "Aduk dan masak terus hingga gula tercampur rata, matang, dan kadar airnya berkurang.",
+    "isyarat_visual": "Adonan terasa berat diaduk, tampak agak kering berkilau kristal gula halus, dan dapat dipulung."
+   },
+   {
+    "langkah": "Dinginkan adonan sebentar, bentuk bulat-bulat sebesar genggaman kecil, lalu kemas ke dalam besek bambu.",
+    "isyarat_visual": "Bola-bola geplak bertekstur berserat kelapa tampak memadat rapi di dalam besek."
+   }
+  ],
+  "variasi": [
+   "Geplak gula pasir aneka warna (putih, hijau pandan, merah muda stroberi, kuning lemon)",
+   "Geplak gula jawa berwarna cokelat tua (daya tahan lebih lama)"
+  ],
+  "tempat_mencicipi": [],
+  "cara_menikmati": "Dimakan langsung dalam porsi kecil sebagai camilan manis bersama teh atau kopi pahit tanpa gula.",
+  "fakta": "Kadar gula tinggi pada geplak bertindak sebagai pengawet alami higroskopis: varian gula pasir tahan sekitar 2 minggu, sedangkan gula jawa hingga 1 bulan.",
+  "visual": {
+   "wadah": "Besek anyaman bambu persegi terbuka yang dilapisi kertas minyak atau daun pisang",
+   "komposisi": "Dari atas: delapan hingga sepuluh bola geplak berdiameter sekitar 3,5-4 cm berwarna putih, merah muda pastel, hijau pandan, kuning lemon, dan cokelat gula jawa tersusun padat acak mengisi besek anyaman bambu. Dari samping: bola-bola tidak sepenuhnya mulus melainkan tampak bertekstur serat kelapa kasar dengan kilau kristal gula tipis.",
+   "palet": [
+    "putih kelapa #f5f2eb",
+    "merah muda pastel #eba0b",
+    "hijau pandan lembut #96cf8e",
+    "kuning lemon lembut #f0d",
+    "cokelat gula jawa #784723",
+    "cokelat muda bambu besek #c7a26b"
+   ],
+   "garnish": "Tidak ada garnish; tampilan warna-warni alami dan serat kelapa menjadi ciri visual utama",
+   "uap_atau_asap": "Tidak ada uap atau asap (disajikan dingin dan kering)",
+   "latar_tradisional": "Meja kayu dengan timbangan tradisional atau kain lurik khas sentra oleh-oleh Bantul"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   },
+   {
+    "id": 2,
+    "judul": "Analisis Makanan Tradisional Yogyakarta sebagai Daya Tarik Wisata Kuliner",
+    "penerbit": "Universitas Dian Nuswantoro",
+    "url": "https://publikasi.dinus.ac.id/unclle/article/view/4674/2444",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "akademik"
+   },
+   {
+    "id": 3,
+    "judul": "Sentra Makanan / Minuman Tradisional (Geplak Dusun Jedigan)",
+    "penerbit": "Dinas Kebudayaan Daerah Istimewa Yogyakarta",
+    "url": "https://jogjabudaya.jogjaprov.go.id/pencarian/data/31/2019?sort=nama&page=9",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 4,
+    "judul": "Eksistensi Geplak Bantul, Kuliner Warisan Budaya Takbenda Nasional",
+    "penerbit": "Jogja Keren",
+    "url": "https://jogjakeren.com/eksistensi-geplak-bantul-kuliner-warisan-budaya-takbenda-nasional/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ },
+ {
+  "nama": "Bakmi Jawa",
+  "ejaan_lain": [
+   "Bakmi Godhog",
+   "Bakmi Goreng Jawa",
+   "Mi Jawa"
+  ],
+  "slug": "bakmi-jawa",
+  "wilayah": "kota-yogyakarta",
+  "tagline": "Mi kuning berkaldu ayam kampung dan telur bebek yang dimasak di atas anglo arang.",
+  "rasa": "gurih",
+  "jenis": "Makanan berat",
+  "ikon": "🍜",
+  "asal_usul": "Bakmi Jawa merupakan hidangan mi tradisional yang banyak dijajakan di Kota Yogyakarta maupun Kabupaten Bantul pada malam hari. Dokumentasi resmi Dinas Pariwisata DIY menjelaskan bahwa daya tarik utama bakmi Jawa terletak pada teknik pemasakan kunonya yang masih menggunakan tungku tanah liat atau anglo dan bahan bakar arang. Proses memasak di atas bara arang tersebut memberikan aroma asap yang khas sekaligus memperdalam cita rasa kuah kaldu. Ciri khas bakmi Jawa Yogyakarta yang juga disoroti liputan media arus utama adalah pemakaian kaldu ayam kampung asli serta telur bebek untuk menghasilkan kuah yang pekat gurih, terutama pada varian bakmi godhog. Sejumlah warung legendaris sudah beroperasi sejak paruh kedua abad ke-20, seperti Bakmi Pak Pele di sisi timur Alun-Alun Utara yang menurut DetikFood berdiri sejak 1982 (sementara direktori lokal menyebut 1983 atau 1970) serta Bakmi Mbah Mo di Bantul. Meski demikian, catatan sejarah tertulis mengenai kapan hidangan mi pertama kali berakulturasi menjadi bakmi Jawa di Yogyakarta belum ditemukan dalam rujukan resmi yang diakses.",
+  "filosofi_atau_makna": "Proses memasak satu per satu di atas anglo arang melambangkan ketelatenan dan penghormatan terhadap kualitas rasa bagi setiap pemesan.",
+  "bahan": [
+   {
+    "nama": "Mi kuning basah atau mi telur",
+    "takaran_umum": "",
+    "tampilan": "Untaian mi bulat berwarna kuning pucat bertekstur kenyal lembut"
+   },
+   {
+    "nama": "Kaldu dan suwiran daging ayam kampung",
+    "takaran_umum": "",
+    "tampilan": "Cairan kaldu keruh keemasan beraroma gurih serta serat daging ayam kampung matang"
+   },
+   {
+    "nama": "Telur bebek",
+    "takaran_umum": "",
+    "tampilan": "Telur yang memberi kekentalan dan kekayaan warna kekuningan pada kuah saat dikocok"
+   },
+   {
+    "nama": "Bumbu rempah dasar dan sayuran pelengkap",
+    "takaran_umum": "",
+    "tampilan": "Campuran bumbu gurih serta irisan sayur segar dan taburan pelengkap"
+   }
+  ],
+  "alat_tradisional": [
+   "Anglo (tungku tanah liat)",
+   "Arang",
+   "Wajan cekung dan pengaduk",
+   "Kipas bambu"
+  ],
+  "cara": [
+   {
+    "langkah": "Siapkan bara arang menyala di dalam anglo tanah liat sebagai sumber panas utama.",
+    "isyarat_visual": "Arang membara merah memancarkan panas stabil dengan asap tipis."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Tumisan bumbu mengeluarkan aroma gurih bawang dan rempah di wajan panas."
+   },
+   {
+    "langkah": "Masukkan telur bebek ke dalam wajan dan campurkan bersama kuah kaldu ayam kampung.",
+    "isyarat_visual": "Kuah kaldu tampak keruh kekuningan lebih pekat karena emulsi telur bebek."
+   },
+   {
+    "langkah": "Masukkan mi dan suwiran daging ayam kampung ke dalam kuah kaldu mendidih di atas anglo.",
+    "isyarat_visual": "Untaian mi melunak menyerap kaldu yang berbuih lembut dan beruap harum."
+   },
+   {
+    "langkah": ".",
+    "isyarat_visual": "Sayuran tampak layu segar dan kuah mencapai tingkat kekentalan sesuai selera."
+   },
+   {
+    "langkah": "Angkat dan tuangkan ke dalam piring atau mangkuk hangat bersama suwiran ayam kampung serta pelengkap.",
+    "isyarat_visual": "Mi tersaji berkilau kaldu pekat dengan kepulan uap dan aroma asap arang yang khas."
+   }
+  ],
+  "variasi": [
+   "Bakmi godhog (berkuah kaldu ayam kampung dan telur bebek yang pekat)",
+   "Bakmi goreng"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Bakmi Pak Pele",
+    "area": "Pojok Tenggara / Timur Alun-Alun Utara (depan SD Keputran), Kota Yogyakarta",
+    "catatan": "Berdiri sejak dekade 1980-an (atau 1970 menurut salah satu direktori lokal) dan dikenal luas dengan bakmi godhog berkaldu ayam kampung pekat serta telur bebek; status buka harus dicek ulang.",
+    "sumber_id": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "cara_menikmati": "Disantap hangat di malam hari menggunakan sendok dan garpu, umumnya disertai potongan cabai rawit atau acar pelengkap sesuai selera.",
+  "fakta": "Kekhasan bakmi Jawa Yogyakarta terletak pada pemasakan memakai tungku anglo arang, kaldu ayam kampung asli, serta telur bebek agar kuah lebih pekat.",
+  "visual": {
+   "wadah": "Piring keramik cekung atau mangkuk putih klasik",
+   "komposisi": "Dari atas: mangkuk berisi tumpukan mi kuning lembut terendam setengah dalam kuah kaldu keruh kuning keemasan kental berbuih telur bebek, dilengkapi suwiran daging ayam kampung dan irisan sayuran hijau. Dari samping: kuah pekat menyelimuti mi di bawah bibir mangkuk dengan kepulan asap hangat.",
+   "palet": [
+    "kuning pucat mi #ebd38a",
+    "kuning keemasan kuah kaldu telur bebek #d6a",
+    "putih kecokelatan suwiran ayam kampung #b89167",
+    "hijau sayuran #54823c",
+    "cokelat bara arang latar #592616"
+   ],
+   "garnish": "Taburan bawang goreng dan irisan sayuran hijau di puncak sajian",
+   "uap_atau_asap": "Uap panas tebal naik dari mangkuk dengan nuansa bara arang di latar dapur",
+   "latar_tradisional": "Anglo tanah liat berbara merah dan meja kayu warung malam di sekitar Alun-Alun Utara"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Warung Bakmi Jawa Legendaris di Jogja",
+    "penerbit": "Dinas Pariwisata Daerah Istimewa Yogyakarta (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/42491/warung-bakmi-jawa-legendaris-di-jogja/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   },
+   {
+    "id": 3,
+    "judul": "Gurih Mantap! 5 Bakmi Jawa Legendaris di Yogyakarta",
+    "penerbit": "DetikFood",
+    "url": "https://food.detik.com/info-kuliner/d-7579683/gurih-mantap-5-bakmi-jawa-legendaris-di-yogyakarta",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 4,
+    "judul": "5 Rekomendasi Bakmi Jawa Hidden Gem di Jogja, Wajib Dicoba",
+    "penerbit": "Liputan.com",
+    "url": "https://www.liputan6.com/lifestyle/read/6326537/5-rekomendasi-bakmi-jawa-hidden-gem-di-jogja-wajib-dicoba",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 5,
+    "judul": "Bakmi Jawa Disukai Sampai ke Luar Negeri",
+    "penerbit": "Fimela.com",
+    "url": "https://www.fimela.com/fashion/read/2640577/bakmi-jawa-disukai-sampai-ke-luar-negeri",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "sedang"
+ },
+ {
+  "nama": "Jadah Tempe",
+  "ejaan_lain": [
+   "Jadah Tempe Mbah Carik"
+  ],
+  "slug": "jadah-tempe",
+  "wilayah": "sleman",
+  "tagline": "Paduan ketan kelapa gurih dan tempe bacem manis berjuluk Burgernya Jawa dari Kaliurang.",
+  "rasa": "gurih",
+  "jenis": "Camilan",
+  "ikon": "🥪",
+  "asal_usul": "Jadah tempe merupakan kuliner tradisional khas kawasan Kaliurang, Kabupaten Sleman, yang dalam buku Jejak Rasa dari Yogyakarta (2018) dijuluki sebagai Burgernya Jawa karena cara penyajiannya yang memadukan jadah dan tempe bacem. Menurut pemberitaan media lokal yang mengutip laman resmi Pemprov DIY, pada 26 Mei 2025 jadah tempe resmi ditetapkan sebagai Warisan Budaya Takbenda (WBTb) Daerah Istimewa Yogyakarta. Sejarah kemunculannya di Kaliurang berkaitan dengan tokoh bernama Sastrodinomo, seorang carik desa yang dikenal dengan sebutan Mbah Carik. Menurut penuturan GBPH Yudhaningrat dalam liputan DetikNews, ketika Sri Sultan Hamengku Buwono IX sering beristirahat di Kaliurang bersama garwa, putra, dan abdi dalem, Sastrodinomo beserta istrinya mengolah beras ketan menjadi jadah lalu memadukannya dengan tempe bacem (yang pada masa awal juga disantap bersama pecel). Karena disukai kalangan istana, Sastrodinomo rutin mengirimkan persembahan jadah tempe ke keraton. Sementara itu, sebutan Mbah Carik menurut pemberitaan media konon diberikan oleh Sri Sultan Hamengku Buwono IX.",
+  "filosofi_atau_makna": "Perpaduan rasa gurih jadah ketan dan manis tempe bacem melambangkan keharmonisan dua unsur rasa yang saling melengkapi dalam keseharian masyarakat Jawa.",
+  "bahan": [
+   {
+    "nama": "Beras ketan",
+    "takaran_umum": "",
+    "tampilan": "Biji beras putih buram yang berubah menjadi adonan pulen kenyal berwarna putih setelah dikukus dan ditumbuk"
+   },
+   {
+    "nama": "Kelapa parut",
+    "takaran_umum": "",
+    "tampilan": "Parutan kelapa putih bersih pemberi rasa gurih dan aroma wangi pada jadah"
+   },
+   {
+    "nama": "Tempe kedelai (dan tahu pada variasi pendamping)",
+    "takaran_umum": "",
+    "tampilan": "Potongan padat kedelai terfermentasi yang berubah cokelat tua mengilap setelah dibacem dan digoreng"
+   },
+   {
+    "nama": "Bumbu bacem dan minyak goreng",
+    "takaran_umum": "",
+    "tampilan": "Larutan bumbu gelap manis untuk merendam tempe semalaman sebelum digoreng"
+   }
+  ],
+  "alat_tradisional": [
+   "Dandang atau kukusan",
+   "Alat penumbuk jadah",
+   "Panci untuk membacem tempe",
+   "Wajan penggorengan",
+   "Kompor atau tungku"
+  ],
+  "cara": [
+   {
+    "langkah": "Siapkan tempe kedelai lalu bacem dengan bumbu bacem selama semalaman agar rasa manis gurih meresap hingga ke dalam.",
+    "isyarat_visual": "Permukaan dan bagian dalam tempe berubah menjadi cokelat gelap dan terasa padat."
+   },
+   {
+    "langkah": "Goreng tempe (serta tahu bacem bila ada) di dalam minyak panas hingga matang dan bagian luarnya berkulit kecokelatan.",
+    "isyarat_visual": "Tempe tampak cokelat tua karamel mengilap dengan tepian sedikit garing."
+   },
+   {
+    "langkah": "Kukus beras ketan bersama parutan kelapa dan garam hingga matang merata.",
+    "isyarat_visual": "Ketan tampak putih mengilap, empuk, dan mengepulkan uap hangat."
+   },
+   {
+    "langkah": "Tumbuk adonan ketan dan kelapa parut selagi masih panas hingga teksturnya menyatu pulen, halus, dan kenyal.",
+    "isyarat_visual": "Butiran ketan tidak lagi terlihat terpisah dan berubah menjadi adonan padat lentur berwarna putih bersih."
+   },
+   {
+    "langkah": "Bentuk atau potong jadah menjadi lempengan persegi atau persegi panjang berukuran genggaman.",
+    "isyarat_visual": "Potongan jadah tampak rapi, padat, dan permukaannya halus."
+   },
+   {
+    "langkah": "Sajikan sepotong jadah bertangkup dengan sepotong tempe bacem goreng (atau ditumpuk seperti roti lapis) saat masih hangat.",
+    "isyarat_visual": "Kontras warna putih bersih jadah dan cokelat tua tempe bacem terlihat jelas."
+   }
+  ],
+  "variasi": [
+   "Jadah tempe bacem klasik",
+   "Jadah tahu bacem",
+   "Pecel jadah tempe (disajikan dengan sayur pecel pada masa awal)"
+  ],
+  "tempat_mencicipi": [
+   {
+    "nama": "Jadah Tempe Mbah Carik",
+    "area": "Jalan Astomulyo, Simpang Lima Wara Kaliurang, Kabupaten Sleman",
+    "catatan": "Perintis legendaris jadah tempe di kawasan wisata Kaliurang sejak era Sri Sultan Hamengku Buwono IX (kawasan Kaliurang dan nama Mbah Carik terverifikasi di Visiting Jogja dan DetikNews, sedangkan alamat jalan spesifik merujuk direktori YogYes); status buka harus dicek ulang.",
+    "sumber_id": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "cara_menikmati": "Dimakan langsung dengan tangan seperti roti lapis (menangkupkan jadah dan tempe bacem) ditemani teh hangat di udara sejuk Kaliurang.",
+  "fakta": "Dijuluki Burgernya Jawa, jadah tempe berasal dari sajian Sastrodinomo (Mbah Carik) untuk Sri Sultan HB IX dan dilaporkan resmi menjadi WBTb DIY pada 2025.",
+  "visual": {
+   "wadah": "Piring anyaman atau besek beralas daun pisang hijau",
+   "komposisi": "Dari atas: empat hingga lima susunan jadah tempe ditata berjajar rapi; masing-masing terdiri atas lempengan jadah ketan putih persegi yang ditumpangi atau dijepitkan pada sepotong tempe bacem cokelat tua. Dari samping: terlihat jelas lapisan padat putih jadah setebal sekitar 1,5 cm menempel rapat dengan lapisan cokelat tua tempe bacem berpola butiran kedelai setebal sekitar 1 cm menyerupai roti lapis.",
+   "palet": [
+    "putih pulen ketan jadah #f7f5ee",
+    "cokelat karamel tempe bacem #5c3317",
+    "krem butiran kedelai tempe #9c6e",
+    "hijau daun pisang #4b7333"
+   ],
+   "garnish": "Susunan daun pisang hijau sebagai alas kontras warna",
+   "uap_atau_asap": "Uap halus lembut dari jadah ketan yang masih hangat",
+   "latar_tradisional": "Meja kayu di warung berkabut pagi lereng Merapi kawasan Kaliurang bersama cangkir teh hangat"
+  },
+  "sumber": [
+   {
+    "id": 1,
+    "judul": "Festival Kuliner Sleman 2018 (Jadah Tempe Mbah Carik)",
+    "penerbit": "Dinas Pariwisata Daerah Istimewa Yogyakarta (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/14189/festival-kuliner-sleman-2018-jajal-jajanan-sleman-4-6-mei-2018/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "resmi"
+   },
+   {
+    "id": 2,
+    "judul": "Tentang Jadah Tempe Mbah Carik, Makanan Kegemaran Sultan Yogya",
+    "penerbit": "DetikNews",
+    "url": "https://news.detik.com/berita-jawa-tengah/d-5894706/tentang-jadah-tempe-mbah-carik-makanan-kegemaran-sultan-yogya",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 3,
+    "judul": "Jadah Tempe Mbah Carik: Dua Sejoli dari Jogja Tempo Doeloe",
+    "penerbit": "YogYes.com",
+    "url": "https://www.yogyes.com/id/yogyakarta-culinary/jadah-tempe-mbah-carik/",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   },
+   {
+    "id": 4,
+    "judul": "Jejak Rasa dari Yogyakarta",
+    "penerbit": "Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan dan Kebudayaan",
+    "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Jejak_Rasa_dari_Yogyakarta-Agustina_Dwi_Rahayu-Desember.pdf",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "buku"
+   },
+   {
+    "id": 5,
+    "judul": "Sejarah Jadah Tempe Mbah Carik, Namanya Merupakan Pemberian Sultan HB IX",
+    "penerbit": "Akurat.co Jogja",
+    "url": "https://jogja.akurat.co/news/23456/sejarah-jadah-tempe-mbah-carik-namanya-merupakan-pemberian-sultan-hb-ix",
+    "tanggal_akses": "2026-12-04",
+    "jenis": "media"
+   }
+  ],
+  "keyakinan": "tinggi"
+ }
+]
