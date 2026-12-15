@@ -1,0 +1,14 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.phpunit.result.cache
+/.idea
+/.phpunit.cache
+/storage/*.key
+/vendor
+/node_modules
+/public/storage
+/public/hot
+database/*.sqlite
+Thumbs.db
